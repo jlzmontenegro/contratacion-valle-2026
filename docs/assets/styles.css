@@ -408,3 +408,27 @@ main { padding: 16px 0 28px; display: grid; gap: 14px; }
 @media (forced-colors: active) {
   .pill::before, .leyenda i, .share-item i, .tip-r i { forced-color-adjust: none; }
 }
+
+/* ---------- Selector de año (control segmentado) ---------- */
+.anios { display: grid; gap: 4px; margin-bottom: 12px; }
+.anios-label { font-size: 0.78rem; font-weight: 600; color: var(--ink-2); }
+.seg {
+  display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 4px;
+  padding: 4px; background: var(--plane);
+  border: 1px solid var(--border); border-radius: 12px;
+}
+.seg button {
+  min-height: 48px; padding: 4px 2px;
+  border: 0; border-radius: 9px; background: transparent; cursor: pointer;
+  display: grid; align-content: center; justify-items: center; gap: 1px;
+  font-size: 1rem; font-weight: 700; line-height: 1.15;
+}
+.seg button small { font-size: 0.7rem; font-weight: 500; color: var(--ink-2); white-space: nowrap; }
+.seg button:hover { background: var(--hover); }
+.seg button[aria-pressed="true"] { background: var(--brand-2); color: #fff; box-shadow: 0 1px 3px rgba(14, 61, 126, 0.35); }
+.seg button[aria-pressed="true"] small { color: rgba(255, 255, 255, 0.88); }
+.kpi-delta { font-size: 0.78rem; font-weight: 600; color: var(--ink); }
+.kpi-delta:empty { display: none; }
+@media (min-width: 1100px) {
+  .anios { grid-template-columns: auto minmax(0, 520px); justify-content: start; align-items: center; gap: 14px; }
+}

@@ -1,4 +1,4 @@
-// Descarga de datos abiertos SECOP II (datos.gov.co) para el tablero de contratación 2026.
+// Descarga de datos abiertos SECOP II (datos.gov.co) para el tablero de contratación 2024–2026.
 // Uso: node scripts/fetch.js            -> guarda en data_raw/
 const fs = require('fs'), path = require('path');
 const OUT = path.join(__dirname, '..', 'data_raw');
@@ -36,9 +36,9 @@ async function enLotes(ids, fn, n = 50) {
   fs.mkdirSync(OUT, { recursive: true });
   const guardar = (f, d) => { fs.writeFileSync(path.join(OUT, f), JSON.stringify(d)); console.log(f, Array.isArray(d) ? d.length : ''); };
 
-  // 1. Contratos SECOP II (una fila por contrato): firmados desde 2025, sin firma, o vigentes en 2026
+  // 1. Contratos SECOP II (una fila por contrato): firmados desde 2024, sin firma, o vigentes en 2024 o después
   const contratos = await q('jbjy-vk9h', {
-    $where: `documento_proveedor in (${lista(NITS)}) AND (fecha_de_firma >= '2025-01-01' OR fecha_de_firma IS NULL OR fecha_de_fin_del_contrato >= '2026-01-01')`,
+    $where: `documento_proveedor in (${lista(NITS)}) AND (fecha_de_firma >= '2024-01-01' OR fecha_de_firma IS NULL OR fecha_de_fin_del_contrato >= '2024-01-01')`,
     $limit: '50000'
   });
   guardar('contratos.json', contratos);

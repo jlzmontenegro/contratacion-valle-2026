@@ -1,6 +1,6 @@
-# Contratación 2026 · Gobernación del Valle y contratistas recurrentes
+# Contratación 2024–2026 · Gobernación del Valle y contratistas recurrentes
 
-Tablero ciudadano con **datos abiertos de SECOP II** sobre los contratos 2026 de la Gobernación del Valle del Cauca (y, como comparación, de sus entidades departamentales y otras entidades públicas) con cuatro contratistas:
+Tablero ciudadano con **datos abiertos de SECOP II** sobre los contratos 2024, 2025 y 2026 de la Gobernación del Valle del Cauca (y, como comparación, de sus entidades departamentales y otras entidades públicas) con cuatro contratistas:
 
 | Contratista | NIT |
 |---|---|
@@ -11,7 +11,7 @@ Tablero ciudadano con **datos abiertos de SECOP II** sobre los contratos 2026 de
 
 **Sitio:** https://jlzmontenegro.github.io/contratacion-valle-2026/
 
-Los filtros quedan en la dirección de la página, así que una consulta filtrada se puede compartir copiando el enlace.
+Se puede ver cada año por separado o los tres juntos, con una gráfica que compara los años por contratista. Los filtros quedan en la dirección de la página, así que una consulta filtrada se puede compartir copiando el enlace.
 
 ## Fuentes
 
@@ -25,8 +25,8 @@ Los filtros quedan en la dirección de la página, así que una consulta filtrad
 
 1. Un solo registro por contrato (`id_contrato`).
 2. Se descartan contratos en **borrador**, **cancelados** o **cedidos**. Los estados «enviado proveedor» y «en aprobación» se **conservan** (adjudicados pendientes de firma).
-3. Duplicados: mismo proceso y misma referencia; o contrato reemplazado (misma entidad, contratista, valor y objeto, firmados con menos de 90 días de diferencia). Se conserva el registro vigente.
-4. Periodo 2026: firmados en 2026, adjudicados sin firma con proceso de 2026, y contratos firmados antes que siguen vigentes en 2026 (se excluyen los terminados anticipadamente antes de 2026).
+3. Duplicados: mismo proceso y misma referencia; o contrato reemplazado (misma entidad, contratista, valor y objeto, con menos de 90 días de diferencia; incluye copias sin firma de contratos que sí se firmaron). Se conserva el registro vigente.
+4. Periodo 2024–2026, año por año: firmados en el año, adjudicados sin firma con proceso del año, y contratos firmados antes que siguen vigentes ese año (no cuentan como vigentes los terminados anticipadamente o cerrados antes de ese año). Los adjudicados sin firma de procesos anteriores a 2024 quedan fuera.
 
 ## Actualizar los datos
 

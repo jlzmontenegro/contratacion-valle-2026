@@ -19,6 +19,8 @@ const DEP = {
   '800090735': 'Contraloría Departamental', '890326969': 'Incolballet',
   '800078402': 'Asamblea Departamental', '890399027': 'Beneficencia del Valle'
 };
+// Nombres que SECOP II registra de forma ambigua
+const NOMBRE_NIT = { '8001136727': 'Gobernación del Tolima', '899999114': 'Gobernación de Cundinamarca' };
 const PROV = {
   '890309152': 'Innovatech', '800199735': 'Fondo Mixto (GESPRODE)',
   '800215293': 'Recreavalle', '800187151': 'Fundación Univalle'
@@ -49,7 +51,7 @@ const titulo = (s) => {
     const lo = p.toLowerCase();
     if (i > 0 && MENORES.has(lo)) return lo;
     return lo.charAt(0).toUpperCase() + lo.slice(1);
-  }).join(' ').replace(/\.$/, '').replace(/ - ICFES$/, ' (ICFES)');
+  }).join(' ').replace(/\.$/, '').replace(/ - ICFES$/, ' (ICFES)').replace(/([A-Za-zÁÉÍÓÚÑáéíóúñ])\d+$/, '$1');
 };
 const entidadCorta = (c) => {
   if (GOB.has(c.nit_entidad)) {
@@ -57,12 +59,16 @@ const entidadCorta = (c) => {
     for (const [re, name] of DEPENDENCIA) if (re.test(n)) return name;
     return titulo(c.nombre_entidad);
   }
-  return DEP[c.nit_entidad] || titulo(c.nombre_entidad);
+  return NOMBRE_NIT[c.nit_entidad] || DEP[c.nit_entidad] || titulo(c.nombre_entidad);
 };
 const ambito = (c) => (GOB.has(c.nit_entidad) ? 'Gobernación del Valle' : DEP[c.nit_entidad] ? 'Entidad departamental' : 'Otra entidad pública');
 const d10 = (s) => (s || '').slice(0, 10);
 const anio = (s) => (s || '').slice(0, 4);
 const limpio = (s) => String(s || '').replace(/;/g, ',').replace(/\s+/g, ' ').trim();
+
+// ---------- Periodo ----------
+const ANIOS = ['2024', '2025', '2026'];
+const PRIMERO = ANIOS[0];
 
 // ---------- Reglas de depuración ----------
 // Todas las reglas se listan en el sitio, aunque no excluyan ningún registro.
@@ -73,19 +79,22 @@ const REGLAS = {
   cedido: 'Contrato cedido a otro contratista',
   dup_proceso: 'Duplicado: mismo proceso y referencia',
   reemplazado: 'Contrato reemplazado por uno idéntico',
-  terminado: 'Terminado anticipadamente antes de 2026',
-  sin_firma_viejo: 'Adjudicado sin firma, de un proceso anterior a 2026'
+  terminado: 'Terminado anticipadamente: no cuenta como vigente',
+  sin_firma_viejo: `Adjudicado sin firma, de un proceso anterior a ${PRIMERO}`
 };
 const capital = (s) => { const t = String(s || '').toLowerCase(); return t.charAt(0).toUpperCase() + t.slice(1); };
 const excluidos = [];
-const excluir = (c, regla, detalle = '') => excluidos.push({
+const excluir = (c, regla, detalle = '', parcial = false) => excluidos.push({
   id: c.id_contrato, referencia: limpio(c.referencia_del_contrato), contratista: PROV[c.documento_proveedor],
   entidad: entidadCorta(c), ambito: ambito(c), estado: capital(c.estado_contrato), valor: Number(c.valor_del_contrato) || 0,
-  fecha: d10(c.fecha_de_firma) || '', regla, motivo: REGLAS[regla], detalle
+  fecha: d10(c.fecha_de_firma) || '', regla, motivo: REGLAS[regla], detalle, parcial
 });
 const modsDe = new Map();
 for (const m of MODS) { if (!modsDe.has(m.id_contrato)) modsDe.set(m.id_contrato, []); modsDe.get(m.id_contrato).push(m); }
 const procesoDe = new Map(PROC.map((p) => [p.id_del_portafolio, p]));
+// Fecha del contrato: la de firma o, si no se ha firmado, la de adjudicación del proceso
+const fechaProceso = (c) => { const p = procesoDe.get(c.proceso_de_compra) || {}; return d10(p.fecha_adjudicacion || p.fecha_de_publicacion_del || p.fecha_de_ultima_publicaci); };
+const fechaClave = (c) => d10(c.fecha_de_firma) || fechaProceso(c);
 
 // Regla 1: un registro por contrato (id_contrato único; se conserva la versión más reciente)
 const porId = new Map();
@@ -109,9 +118,10 @@ vivos = vivos.filter((c) => {
 });
 
 // Regla 3: duplicados. (a) mismo proceso y misma referencia; (b) misma entidad, contratista, valor y objeto,
-// firmados con menos de 90 días de diferencia (contrato reemplazado). Se conserva el registro "vivo".
+// con menos de 90 días entre sus fechas (contrato reemplazado, o borrador sin firma de un contrato que sí se firmó).
+// Se conserva el registro "vivo": firmado, no terminado y con valor.
 const vitalidad = (c) => (c.fecha_de_firma ? 8 : 0) + (/terminado|cerrado/i.test(c.estado_contrato) ? 0 : 4) + (Number(c.valor_del_contrato) > 0 ? 2 : 0);
-const mejor = (a, b) => (vitalidad(a) !== vitalidad(b) ? (vitalidad(a) > vitalidad(b) ? a : b) : ((a.fecha_de_firma || '') >= (b.fecha_de_firma || '') ? a : b));
+const mejor = (a, b) => (vitalidad(a) !== vitalidad(b) ? (vitalidad(a) > vitalidad(b) ? a : b) : (fechaClave(a) >= fechaClave(b) ? a : b));
 const fuera = new Set();
 const agrupar = (clave, motivo, mismoGrupo = () => true) => {
   const g = new Map();
@@ -121,40 +131,41 @@ const agrupar = (clave, motivo, mismoGrupo = () => true) => {
     const keep = lista.reduce(mejor);
     for (const c of lista) if (c !== keep && !fuera.has(c.id_contrato) && mismoGrupo(c, keep)) {
       fuera.add(c.id_contrato);
-      excluir(c, motivo, `Se conserva ${limpio(keep.referencia_del_contrato) || keep.id_contrato} (${keep.id_contrato})`);
+      excluir(c, motivo, `Se conserva ${limpio(keep.referencia_del_contrato) || keep.id_contrato} (${keep.id_contrato}), ${keep.fecha_de_firma ? 'firmado el ' + d10(keep.fecha_de_firma) : 'sin firma'}`);
     }
   }
 };
 agrupar((c) => c.proceso_de_compra && `${c.proceso_de_compra}|${sinTildes(c.referencia_del_contrato).replace(/[^A-Z0-9]/g, '')}`, 'dup_proceso');
 const dias = (a, b) => Math.abs(new Date(a || '1900-01-01') - new Date(b || '1900-01-01')) / 864e5;
 agrupar((c) => `${c.nit_entidad}|${c.documento_proveedor}|${Number(c.valor_del_contrato)}|${sinTildes(c.objeto_del_contrato).replace(/[^A-Z0-9]/g, '').slice(0, 150)}`,
-  'reemplazado', (c, keep) => dias(c.fecha_de_firma, keep.fecha_de_firma) <= 90);
+  'reemplazado', (c, keep) => dias(fechaClave(c), fechaClave(keep)) <= 90);
 vivos = vivos.filter((c) => !fuera.has(c.id_contrato));
 
-// Regla 4: periodo 2026
+// Regla 4: periodo 2024–2026, año por año.
+//  - Firmado en el año X: fecha de firma en X.
+//  - Adjudicado sin firma en X: sin fecha de firma y proceso adjudicado en X.
+//  - Vigente en X (firmado antes): firmado antes de X, con terminación pactada en X o después,
+//    y sin terminación anticipada ni cierre registrados antes de X.
 const TERMINACION = /termina(ci[oó]n)?\s+anticipad|terminar\s+anticipad|liquida(r|ci[oó]n)?\s+anticipad/i;
-const terminadoAntesDe2026 = (c) =>
-  (/terminado|cerrado/i.test(c.estado_contrato) && d10(c.ultima_actualizacion) < '2026-01-01') ||
-  (modsDe.get(c.id_contrato) || []).some((m) => TERMINACION.test(m.descripcion || '') && d10(m.fecharegistro) < '2026-01-01');
+const terminadoAntesDe = (c, y) =>
+  (/terminado|cerrado/i.test(c.estado_contrato) && d10(c.ultima_actualizacion) < `${y}-01-01`) ||
+  (modsDe.get(c.id_contrato) || []).some((m) => TERMINACION.test(m.descripcion || '') && d10(m.fecharegistro) < `${y}-01-01`);
 const rows = [];
 for (const c of vivos) {
   const firma = d10(c.fecha_de_firma), fin = d10(c.fecha_de_fin_del_contrato);
-  let corte = null, fechaRef = firma;
-  if (!firma) {
-    // Adjudicados sin firma ("enviado Proveedor", "En aprobación"): se conservan y se ubican en el año de su proceso
-    const p = procesoDe.get(c.proceso_de_compra) || {};
-    fechaRef = d10(p.fecha_adjudicacion || p.fecha_de_publicacion_del || p.fecha_de_ultima_publicaci);
-    if (anio(fechaRef) === '2026') corte = 'Adjudicado sin firma';
-    else {
-      excluir(c, 'sin_firma_viejo', `Proceso de ${fechaRef || 'fecha desconocida'}; plazo hasta ${fin || 'sin fecha'}`);
-      continue;
-    }
-  } else if (anio(firma) === '2026') corte = 'Firmado en 2026';
-  else if (fin >= '2026-01-01') {
-    if (terminadoAntesDe2026(c)) { excluir(c, 'terminado', `Fin pactado ${fin}`); continue; }
-    corte = 'Vigente en 2026 (firmado antes)';
-  } else continue; // firmado y terminado antes de 2026: fuera del periodo
-  const mods26 = (modsDe.get(c.id_contrato) || []).filter((m) => anio(m.fecharegistro) === '2026');
+  const fechaRef = firma || fechaProceso(c);
+  const anioRef = anio(fechaRef);
+  if (!firma && anioRef < PRIMERO) {
+    excluir(c, 'sin_firma_viejo', `Proceso de ${fechaRef || 'fecha desconocida'}; plazo hasta ${fin || 'sin fecha'}`);
+    continue;
+  }
+  const vigente = [], retirado = [];
+  if (firma) for (const y of ANIOS) {
+    if (firma < `${y}-01-01` && fin >= `${y}-01-01`) (terminadoAntesDe(c, y) ? retirado : vigente).push(y);
+  }
+  const enPeriodo = ANIOS.includes(anioRef) || vigente.length > 0;
+  if (retirado.length) excluir(c, 'terminado', `Fin pactado ${fin}; no se cuenta como vigente en ${retirado.join(' y ')}`, enPeriodo);
+  if (!enPeriodo) continue; // firmado y terminado antes de 2024: fuera del periodo
   const url = c.urlproceso && /^https:\/\//.test(c.urlproceso.url || '') ? c.urlproceso.url : '';
   rows.push({
     id: c.id_contrato,
@@ -165,10 +176,11 @@ for (const c of vivos) {
     entidad: entidadCorta(c),
     entidad_secop: limpio(c.nombre_entidad),
     nit_entidad: c.nit_entidad,
-    corte,
+    sin_firma: !firma,
     fecha_firma: firma,
     fecha_referencia: fechaRef,
-    mes: fechaRef.slice(0, 7),
+    anio: anioRef,
+    vigente_en: vigente,
     fecha_inicio: d10(c.fecha_de_inicio_del_contrato),
     fecha_fin: fin,
     estado: capital(c.estado_contrato),
@@ -176,13 +188,12 @@ for (const c of vivos) {
     modalidad: c.modalidad_de_contratacion || '',
     tipo: c.tipo_de_contrato || '',
     objeto: limpio(c.objeto_del_contrato),
-    modificaciones_2026: mods26.length,
     url
   });
 }
 rows.sort((a, b) => b.valor - a.valor);
 const ids = new Set(rows.map((r) => r.id));
-const modificaciones = MODS.filter((m) => ids.has(m.id_contrato) && anio(m.fecharegistro) === '2026')
+const modificaciones = MODS.filter((m) => ids.has(m.id_contrato) && ANIOS.includes(anio(m.fecharegistro)))
   .map((m) => ({ id: m.id_contrato, fecha: d10(m.fecharegistro), tipo: m.tipo, descripcion: limpio(m.descripcion) }))
   .sort((a, b) => a.fecha.localeCompare(b.fecha));
 
@@ -190,17 +201,19 @@ const modificaciones = MODS.filter((m) => ids.has(m.id_contrato) && anio(m.fecha
 fs.mkdirSync(OUT, { recursive: true });
 const orden = Object.keys(REGLAS);
 excluidos.sort((a, b) => orden.indexOf(a.regla) - orden.indexOf(b.regla) || b.valor - a.valor);
+const totales = excluidos.filter((e) => !e.parcial);
 const reglas = orden.map((k) => {
   const e = excluidos.filter((x) => x.regla === k);
-  return { regla: k, motivo: REGLAS[k], registros: e.length, valor: e.reduce((s, x) => s + x.valor, 0) };
+  return { regla: k, motivo: REGLAS[k], registros: e.length, parciales: e.filter((x) => x.parcial).length, valor: e.filter((x) => !x.parcial).reduce((s, x) => s + x.valor, 0) };
 });
 const meta = {
-  fuente: 'SECOP II – Contratos Electrónicos (jbjy-vk9h) y SECOP II – Adiciones (cb9c-h8sn), datos.gov.co',
+  fuente: 'SECOP II – Contratos Electrónicos (jbjy-vk9h), Adiciones (cb9c-h8sn) y Procesos (p6dx-8zbt), datos.gov.co',
+  anios: ANIOS,
   corte_datos: META.dataset_actualizado, descargado: META.descargado, generado: new Date().toISOString(),
-  registros_descargados: C.length, contratos_publicados: rows.length, registros_excluidos: excluidos.length,
-  fuera_de_periodo: C.length - rows.length - excluidos.length, reglas
+  registros_descargados: C.length, contratos_publicados: rows.length, registros_excluidos: totales.length,
+  fuera_de_periodo: C.length - rows.length - totales.length, reglas
 };
-const escribir = (f, d) => fs.writeFileSync(path.join(OUT, f), JSON.stringify(d, null, f.endsWith('.json') ? 1 : 0));
+const escribir = (f, d) => fs.writeFileSync(path.join(OUT, f), JSON.stringify(d, null, 1));
 escribir('contratos.json', rows);
 escribir('modificaciones.json', modificaciones);
 escribir('depuracion.json', excluidos);
@@ -209,12 +222,14 @@ escribir('meta.json', meta);
 fs.writeFileSync(path.join(OUT, 'datos.js'),
   `// Generado por scripts/build.js — no editar a mano\nwindow.DATOS=${JSON.stringify({ meta, contratos: rows, modificaciones, depuracion: excluidos })};\n`);
 
-// Resumen en consola
-const suma = (a) => [a.length, a.reduce((s, r) => s + r.valor, 0)];
-console.log('descargados', C.length, '| publicados', rows.length, '| excluidos (con motivo)', excluidos.length);
-const m = {}; for (const e of excluidos) { m[e.motivo] = m[e.motivo] || [0, 0]; m[e.motivo][0]++; m[e.motivo][1] += e.valor; }
-for (const [k, v] of Object.entries(m)) console.log('  -', k, v[0], v[1].toLocaleString('es-CO'));
-console.log('Gob firmados 2026', suma(rows.filter((r) => r.ambito === 'Gobernación del Valle' && r.corte === 'Firmado en 2026')));
-console.log('Gob pendientes 2026', suma(rows.filter((r) => r.ambito === 'Gobernación del Valle' && r.corte === 'Pendiente de firma (2026)')));
-console.log('Gob vigentes', suma(rows.filter((r) => r.ambito === 'Gobernación del Valle' && r.corte.startsWith('Vigente'))));
-console.log('Todas firmados 2026', suma(rows.filter((r) => r.corte === 'Firmado en 2026')));
+// ---------- Resumen en consola ----------
+const suma = (a) => `${a.length} / $${a.reduce((s, r) => s + r.valor, 0).toLocaleString('es-CO')}`;
+console.log('descargados', C.length, '| publicados', rows.length, '| excluidos', totales.length, '| ajustes parciales', excluidos.length - totales.length, '| fuera de periodo', meta.fuera_de_periodo);
+for (const r of reglas) if (r.registros) console.log('  -', r.motivo, r.registros, r.parciales ? `(${r.parciales} parciales)` : '', r.valor.toLocaleString('es-CO'));
+const gob = (r) => r.ambito === 'Gobernación del Valle';
+for (const y of ANIOS) {
+  console.log(y, '| Gob firmados', suma(rows.filter((r) => gob(r) && r.anio === y && !r.sin_firma)),
+    '| Gob sin firma', suma(rows.filter((r) => gob(r) && r.anio === y && r.sin_firma)),
+    '| Gob vigentes', suma(rows.filter((r) => gob(r) && r.vigente_en.includes(y))),
+    '| Todas firmados', suma(rows.filter((r) => r.anio === y && !r.sin_firma)));
+}

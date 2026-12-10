@@ -1,5 +1,19 @@
 [
  {
+  "id": "CO1.PCCNTR.7027417",
+  "referencia": "IND-24-5631",
+  "contratista": "Fondo Mixto (GESPRODE)",
+  "entidad": "Indervalle",
+  "ambito": "Entidad departamental",
+  "estado": "Enviado proveedor",
+  "valor": 1610223380,
+  "fecha": "",
+  "regla": "dup_proceso",
+  "motivo": "Duplicado: mismo proceso y referencia",
+  "detalle": "Se conserva IND-24-5631 (CO1.PCCNTR.7027625), firmado el 2024-11-14",
+  "parcial": false
+ },
+ {
   "id": "CO1.PCCNTR.8506760",
   "referencia": "1.240.18.02-16585",
   "contratista": "Recreavalle",
@@ -10,7 +24,8 @@
   "fecha": "2025-10-31",
   "regla": "dup_proceso",
   "motivo": "Duplicado: mismo proceso y referencia",
-  "detalle": "Se conserva 1.240.18.02-16585 (CO1.PCCNTR.8535304)"
+  "detalle": "Se conserva 1.240.18.02-16585 (CO1.PCCNTR.8535304), firmado el 2025-11-05",
+  "parcial": false
  },
  {
   "id": "CO1.PCCNTR.8447921",
@@ -23,7 +38,36 @@
   "fecha": "2025-10-14",
   "regla": "reemplazado",
   "motivo": "Contrato reemplazado por uno idéntico",
-  "detalle": "Se conserva 1.360.17.17-16538 (CO1.PCCNTR.8464310)"
+  "detalle": "Se conserva 1.360.17.17-16538 (CO1.PCCNTR.8464310), firmado el 2025-10-17",
+  "parcial": false
+ },
+ {
+  "id": "CO1.PCCNTR.6487501",
+  "referencia": "1.410.18.02-8506",
+  "contratista": "Fondo Mixto (GESPRODE)",
+  "entidad": "Sec. de Convivencia y Seguridad",
+  "ambito": "Gobernación del Valle",
+  "estado": "Enviado proveedor",
+  "valor": 255000000,
+  "fecha": "",
+  "regla": "reemplazado",
+  "motivo": "Contrato reemplazado por uno idéntico",
+  "detalle": "Se conserva 1.410.18.02--8506 (CO1.PCCNTR.6492501), firmado el 2024-07-05",
+  "parcial": false
+ },
+ {
+  "id": "CO1.PCCNTR.5700019",
+  "referencia": "1.310-13.01.0586",
+  "contratista": "Fondo Mixto (GESPRODE)",
+  "entidad": "Sec. de Infraestructura",
+  "ambito": "Gobernación del Valle",
+  "estado": "Terminado",
+  "valor": 3413844387,
+  "fecha": "2023-12-29",
+  "regla": "terminado",
+  "motivo": "Terminado anticipadamente: no cuenta como vigente",
+  "detalle": "Fin pactado 2025-06-19; no se cuenta como vigente en 2025",
+  "parcial": true
  },
  {
   "id": "CO1.PCCNTR.3031939",
@@ -35,8 +79,9 @@
   "valor": 27309997290,
   "fecha": "",
   "regla": "sin_firma_viejo",
-  "motivo": "Adjudicado sin firma, de un proceso anterior a 2026",
-  "detalle": "Proceso de 2021-11-13; plazo hasta 2021-05-13"
+  "motivo": "Adjudicado sin firma, de un proceso anterior a 2024",
+  "detalle": "Proceso de 2021-11-13; plazo hasta 2021-05-13",
+  "parcial": false
  },
  {
   "id": "CO1.PCCNTR.2800316",
@@ -48,8 +93,9 @@
   "valor": 27061131107,
   "fecha": "",
   "regla": "sin_firma_viejo",
-  "motivo": "Adjudicado sin firma, de un proceso anterior a 2026",
-  "detalle": "Proceso de 2021-08-27; plazo hasta 2021-12-31"
+  "motivo": "Adjudicado sin firma, de un proceso anterior a 2024",
+  "detalle": "Proceso de 2021-08-27; plazo hasta 2021-12-31",
+  "parcial": false
  },
  {
   "id": "CO1.PCCNTR.4061495",
@@ -61,8 +107,9 @@
   "valor": 16195050000,
   "fecha": "",
   "regla": "sin_firma_viejo",
-  "motivo": "Adjudicado sin firma, de un proceso anterior a 2026",
-  "detalle": "Proceso de 2022-09-26; plazo hasta 2022-12-17"
+  "motivo": "Adjudicado sin firma, de un proceso anterior a 2024",
+  "detalle": "Proceso de 2022-09-26; plazo hasta 2022-12-17",
+  "parcial": false
  },
  {
   "id": "CO1.PCCNTR.1914109",
@@ -74,21 +121,9 @@
   "valor": 2037405408,
   "fecha": "",
   "regla": "sin_firma_viejo",
-  "motivo": "Adjudicado sin firma, de un proceso anterior a 2026",
-  "detalle": "Proceso de 2020-10-14; plazo hasta 2020-12-15"
- },
- {
-  "id": "CO1.PCCNTR.7027417",
-  "referencia": "IND-24-5631",
-  "contratista": "Fondo Mixto (GESPRODE)",
-  "entidad": "Indervalle",
-  "ambito": "Entidad departamental",
-  "estado": "Enviado proveedor",
-  "valor": 1610223380,
-  "fecha": "",
-  "regla": "sin_firma_viejo",
-  "motivo": "Adjudicado sin firma, de un proceso anterior a 2026",
-  "detalle": "Proceso de 2024-11-14; plazo hasta 2024-12-13"
+  "motivo": "Adjudicado sin firma, de un proceso anterior a 2024",
+  "detalle": "Proceso de 2020-10-14; plazo hasta 2020-12-15",
+  "parcial": false
  },
  {
   "id": "CO1.PCCNTR.3901154",
@@ -100,8 +135,9 @@
   "valor": 1518447455,
   "fecha": "",
   "regla": "sin_firma_viejo",
-  "motivo": "Adjudicado sin firma, de un proceso anterior a 2026",
-  "detalle": "Proceso de 2022-08-09; plazo hasta 2021-12-17"
+  "motivo": "Adjudicado sin firma, de un proceso anterior a 2024",
+  "detalle": "Proceso de 2022-08-09; plazo hasta 2021-12-17",
+  "parcial": false
  },
  {
   "id": "CO1.PCCNTR.2900462",
@@ -113,8 +149,9 @@
   "valor": 509555053,
   "fecha": "",
   "regla": "sin_firma_viejo",
-  "motivo": "Adjudicado sin firma, de un proceso anterior a 2026",
-  "detalle": "Proceso de 2021-09-30; plazo hasta 2021-12-31"
+  "motivo": "Adjudicado sin firma, de un proceso anterior a 2024",
+  "detalle": "Proceso de 2021-09-30; plazo hasta 2021-12-31",
+  "parcial": false
  },
  {
   "id": "CO1.PCCNTR.4139998",
@@ -126,8 +163,9 @@
   "valor": 420000000,
   "fecha": "",
   "regla": "sin_firma_viejo",
-  "motivo": "Adjudicado sin firma, de un proceso anterior a 2026",
-  "detalle": "Proceso de 2022-10-20; plazo hasta 2022-12-15"
+  "motivo": "Adjudicado sin firma, de un proceso anterior a 2024",
+  "detalle": "Proceso de 2022-10-20; plazo hasta 2022-12-15",
+  "parcial": false
  },
  {
   "id": "CO1.PCCNTR.3969749",
@@ -139,21 +177,9 @@
   "valor": 367500000,
   "fecha": "",
   "regla": "sin_firma_viejo",
-  "motivo": "Adjudicado sin firma, de un proceso anterior a 2026",
-  "detalle": "Proceso de 2022-08-30; plazo hasta 2022-12-10"
- },
- {
-  "id": "CO1.PCCNTR.6487501",
-  "referencia": "1.410.18.02-8506",
-  "contratista": "Fondo Mixto (GESPRODE)",
-  "entidad": "Sec. de Convivencia y Seguridad",
-  "ambito": "Gobernación del Valle",
-  "estado": "Enviado proveedor",
-  "valor": 255000000,
-  "fecha": "",
-  "regla": "sin_firma_viejo",
-  "motivo": "Adjudicado sin firma, de un proceso anterior a 2026",
-  "detalle": "Proceso de 2024-07-02; plazo hasta 2024-10-30"
+  "motivo": "Adjudicado sin firma, de un proceso anterior a 2024",
+  "detalle": "Proceso de 2022-08-30; plazo hasta 2022-12-10",
+  "parcial": false
  },
  {
   "id": "CO1.PCCNTR.5167659",
@@ -165,8 +191,9 @@
   "valor": 241521000,
   "fecha": "",
   "regla": "sin_firma_viejo",
-  "motivo": "Adjudicado sin firma, de un proceso anterior a 2026",
-  "detalle": "Proceso de 2023-06-28; plazo hasta 2023-12-29"
+  "motivo": "Adjudicado sin firma, de un proceso anterior a 2024",
+  "detalle": "Proceso de 2023-06-28; plazo hasta 2023-12-29",
+  "parcial": false
  },
  {
   "id": "CO1.PCCNTR.2967128",
@@ -178,8 +205,9 @@
   "valor": 87500000,
   "fecha": "",
   "regla": "sin_firma_viejo",
-  "motivo": "Adjudicado sin firma, de un proceso anterior a 2026",
-  "detalle": "Proceso de 2021-10-25; plazo hasta 2021-11-30"
+  "motivo": "Adjudicado sin firma, de un proceso anterior a 2024",
+  "detalle": "Proceso de 2021-10-25; plazo hasta 2021-11-30",
+  "parcial": false
  },
  {
   "id": "CO1.PCCNTR.514101",
@@ -191,7 +219,8 @@
   "valor": 5338615,
   "fecha": "",
   "regla": "sin_firma_viejo",
-  "motivo": "Adjudicado sin firma, de un proceso anterior a 2026",
-  "detalle": "Proceso de 2018-07-31; plazo hasta 2018-12-31"
+  "motivo": "Adjudicado sin firma, de un proceso anterior a 2024",
+  "detalle": "Proceso de 2018-07-31; plazo hasta 2018-12-31",
+  "parcial": false
  }
 ]
