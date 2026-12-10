@@ -1,0 +1,60 @@
+{
+ "fuente": "SECOP II – Contratos Electrónicos (jbjy-vk9h) y SECOP II – Adiciones (cb9c-h8sn), datos.gov.co",
+ "corte_datos": "2026-12-09T14:05:29.000Z",
+ "descargado": "2026-12-10T15:46:51.970Z",
+ "generado": "2026-12-10T15:52:24.498Z",
+ "registros_descargados": 267,
+ "contratos_publicados": 123,
+ "registros_excluidos": 15,
+ "fuera_de_periodo": 129,
+ "reglas": [
+  {
+   "regla": "repetido",
+   "motivo": "Registro repetido del mismo contrato",
+   "registros": 0,
+   "valor": 0
+  },
+  {
+   "regla": "borrador",
+   "motivo": "Contrato en borrador",
+   "registros": 0,
+   "valor": 0
+  },
+  {
+   "regla": "cancelado",
+   "motivo": "Contrato cancelado",
+   "registros": 0,
+   "valor": 0
+  },
+  {
+   "regla": "cedido",
+   "motivo": "Contrato cedido a otro contratista",
+   "registros": 0,
+   "valor": 0
+  },
+  {
+   "regla": "dup_proceso",
+   "motivo": "Duplicado: mismo proceso y referencia",
+   "registros": 1,
+   "valor": 0
+  },
+  {
+   "regla": "reemplazado",
+   "motivo": "Contrato reemplazado por uno idéntico",
+   "registros": 1,
+   "valor": 12599635260
+  },
+  {
+   "regla": "terminado",
+   "motivo": "Terminado anticipadamente antes de 2026",
+   "registros": 0,
+   "valor": 0
+  },
+  {
+   "regla": "sin_firma_viejo",
+   "motivo": "Adjudicado sin firma, de un proceso anterior a 2026",
+   "registros": 13,
+   "valor": 77618669308
+  }
+ ]
+}

@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Contratación 2026 · Gobernación del Valle y contratistas recurrentes</title>
+  <meta name="description" content="Tablero ciudadano con datos abiertos de SECOP II: contratos 2026 de la Gobernación del Valle del Cauca con Innovatech, Fondo Mixto (GESPRODE), Recreavalle y Fundación Univalle.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#0e3d7e">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230e3d7e'/%3E%3Crect x='7' y='17' width='4' height='8' rx='1.5' fill='%23f2a600'/%3E%3Crect x='14' y='11' width='4' height='14' rx='1.5' fill='%2300b894'/%3E%3Crect x='21' y='6' width='4' height='19' rx='1.5' fill='%23ffffff'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script src="data/datos.js" defer></script>
+  <script src="assets/app.js" defer></script>
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <p class="hero-kicker">Datos abiertos · SECOP II</p>
+      <h1>Contratación 2026 de la Gobernación del Valle con sus contratistas recurrentes</h1>
+      <p class="hero-sub">Innovatech (antes Impretics), Fondo Mixto (GESPRODE), Recreavalle y Fundación Universidad del Valle.</p>
+      <p class="hero-meta" id="corte">Cargando datos…</p>
+    </div>
+  </header>
+
+  <main class="wrap" id="app" aria-busy="true">
+    <section class="card filtros" id="filtros" aria-label="Filtros">
+      <div class="filtros-head">
+        <h2>Filtros</h2>
+        <button type="button" class="btn-link" id="limpiar">Restablecer</button>
+      </div>
+      <div class="filtros-grid">
+        <label class="campo">
+          <span>Entidad contratante</span>
+          <select id="f-ambito"></select>
+        </label>
+        <label class="campo">
+          <span>Periodo / estado</span>
+          <select id="f-corte"></select>
+        </label>
+        <label class="campo">
+          <span>Contratista</span>
+          <select id="f-prov"></select>
+        </label>
+        <label class="campo">
+          <span>Dependencia o entidad</span>
+          <select id="f-dep"></select>
+        </label>
+        <label class="campo campo-ancho">
+          <span>Buscar en el objeto, la entidad o la referencia</span>
+          <input type="search" id="f-q" placeholder="Ej.: interventoría, gaceta, eventos…" autocomplete="off">
+        </label>
+      </div>
+      <div class="chips" id="chips" aria-live="polite"></div>
+    </section>
+
+    <p class="resumen" id="resumen" aria-live="polite"></p>
+
+    <section class="kpis" aria-label="Indicadores">
+      <div class="card kpi"><span class="kpi-label">Contratos</span><strong class="kpi-val" id="k-n">—</strong><span class="kpi-sub" id="k-n-sub"></span></div>
+      <div class="card kpi"><span class="kpi-label">Valor total</span><strong class="kpi-val" id="k-valor">—</strong><span class="kpi-sub" id="k-valor-sub"></span></div>
+      <div class="card kpi"><span class="kpi-label">Contratación directa</span><strong class="kpi-val" id="k-directa">—</strong><span class="kpi-sub" id="k-directa-sub"></span></div>
+      <div class="card kpi kpi-click" id="k-mayor-card" role="button" tabindex="0"><span class="kpi-label">Contrato más grande</span><strong class="kpi-val" id="k-mayor">—</strong><span class="kpi-sub" id="k-mayor-sub"></span></div>
+    </section>
+
+    <section class="graficos">
+      <article class="card graf" id="g-participacion">
+        <h2>Participación por contratista</h2>
+        <p class="sub">Parte del valor total. Toque un contratista para filtrar.</p>
+        <div class="chart chart-share"></div>
+        <ul class="share-list" id="share-list"></ul>
+      </article>
+
+      <article class="card graf" id="g-tiempo">
+        <h2 id="g-tiempo-titulo">Valor firmado por mes</h2>
+        <ul class="leyenda" aria-label="Contratistas">
+          <li><i style="background:var(--s1)"></i>Innovatech</li>
+          <li><i style="background:var(--s2)"></i>Fondo Mixto (GESPRODE)</li>
+          <li><i style="background:var(--s3)"></i>Recreavalle</li>
+          <li><i style="background:var(--s4)"></i>Fundación Univalle</li>
+        </ul>
+        <div class="chart chart-tiempo"></div>
+      </article>
+
+      <article class="card graf graf-ancho" id="g-entidades">
+        <h2>¿Qué dependencia o entidad contrata?</h2>
+        <p class="sub">Valor por entidad contratante y contratista. Toque una fila para filtrar.</p>
+        <ul class="leyenda" aria-label="Contratistas">
+          <li><i style="background:var(--s1)"></i>Innovatech</li>
+          <li><i style="background:var(--s2)"></i>Fondo Mixto (GESPRODE)</li>
+          <li><i style="background:var(--s3)"></i>Recreavalle</li>
+          <li><i style="background:var(--s4)"></i>Fundación Univalle</li>
+        </ul>
+        <div class="chart chart-entidades"></div>
+      </article>
+
+      <article class="card graf graf-ancho" id="g-distribucion">
+        <h2>Tamaño de cada contrato</h2>
+        <p class="sub">Cada punto es un contrato. La línea vertical marca la mediana. Toque un punto para ver el detalle.</p>
+        <div class="chart chart-dist"></div>
+        <p class="nota" id="dist-nota"></p>
+      </article>
+    </section>
+
+    <section class="card" id="contratos">
+      <div class="tabla-head">
+        <div>
+          <h2>Contratos</h2>
+          <p class="sub" id="t-count">—</p>
+        </div>
+        <div class="tabla-acciones">
+          <label class="orden-movil">
+            <span class="sr">Ordenar por</span>
+            <select id="t-orden">
+              <option value="valor:-1">Mayor valor</option>
+              <option value="valor:1">Menor valor</option>
+              <option value="fecha_referencia:-1">Más recientes</option>
+              <option value="fecha_referencia:1">Más antiguos</option>
+              <option value="contratista:1">Contratista (A–Z)</option>
+              <option value="entidad:1">Entidad (A–Z)</option>
+            </select>
+          </label>
+          <button type="button" class="btn" id="descargar">Descargar CSV</button>
+        </div>
+      </div>
+      <ul class="tarjetas" id="t-tarjetas"></ul>
+      <p class="vacio" id="t-vacio" hidden>No hay contratos con estos filtros.</p>
+      <div class="tabla-wrap">
+        <table class="tabla">
+          <thead>
+            <tr>
+              <th data-sort="fecha_referencia" tabindex="0">Fecha</th>
+              <th data-sort="contratista" tabindex="0">Contratista</th>
+              <th data-sort="entidad" tabindex="0">Entidad / dependencia</th>
+              <th>Objeto</th>
+              <th data-sort="valor" class="num" tabindex="0" aria-sort="descending">Valor</th>
+              <th data-sort="estado" tabindex="0">Estado</th>
+              <th data-sort="modificaciones_2026" class="num" tabindex="0">Modif. 2026</th>
+            </tr>
+          </thead>
+          <tbody id="t-body"></tbody>
+        </table>
+      </div>
+      <button type="button" class="btn btn-sec mas" id="t-mas" hidden>Mostrar más</button>
+    </section>
+
+    <section class="card" id="depuracion">
+      <h2>Depuración de los datos</h2>
+      <p class="sub" id="dep-resumen">—</p>
+      <ul class="dep-grid" id="dep-grid"></ul>
+      <details class="dep-detalle">
+        <summary>Ver los registros excluidos</summary>
+        <ul class="dep-lista" id="dep-lista"></ul>
+      </details>
+    </section>
+
+    <details class="card notas" id="metodologia">
+      <summary>Cómo se armaron estas cifras</summary>
+      <ul>
+        <li><b>Fuente:</b> datos abiertos de Colombia (datos.gov.co), dataset «SECOP II – Contratos Electrónicos», que trae una fila por contrato, y «SECOP II – Adiciones» para las modificaciones. No se usa «SECOP Integrado» porque repite cada versión de un mismo contrato (aprobado y modificado) e infla los totales.</li>
+        <li><b>Contratistas (por NIT):</b> Innovatech E.I.C.E., antes Impretics (890309152); Fondo Mixto para la Promoción del Deporte, el Desarrollo Integral y la Gestión Social – GESPRODE (800199735); Recreavalle (800215293); Fundación Universidad del Valle (800187151). El Fondo Mixto de Cultura y las Artes del Valle (800214426) es otra entidad y no se incluye.</li>
+        <li><b>Gobernación del Valle (sector central):</b> secretarías y departamentos administrativos que contratan con el NIT 890399029. <b>Entidades departamentales:</b> Indervalle, Infivalle, INCIVA, Biblioteca Departamental, Unidad Ejecutora de Saneamiento, Contraloría Departamental, Incolballet, Asamblea y Beneficencia del Valle.</li>
+        <li><b>Firmados en 2026:</b> fecha de firma en 2026. <b>Adjudicados sin firma:</b> contratos en estado «enviado proveedor» o «en aprobación» (se conservan, no se descartan), ubicados en el año de su proceso; los de procesos anteriores a 2026 quedan fuera del periodo. <b>Vigentes en 2026:</b> firmados antes de 2026 con terminación pactada en 2026 o después, sin terminación anticipada antes de 2026.</li>
+        <li><b>Depuración:</b> se descartan borradores, cancelados y cedidos; registros repetidos del mismo contrato; duplicados del mismo proceso y referencia; y contratos reemplazados (misma entidad, contratista, valor y objeto, firmados con menos de 90 días de diferencia). Cada exclusión queda listada arriba con su motivo.</li>
+        <li><b>Valor:</b> el «valor del contrato» que reporta SECOP II al corte, que ya incluye las adiciones registradas. Los pagos casi no se reportan en SECOP II, por eso no se muestran.</li>
+        <li><b>Solo SECOP II:</b> en «Todas las entidades públicas» no se suman contratos de SECOP I (por ejemplo, 2 contratos 2026 de GESPRODE con la Alcaldía de Inírida).</li>
+      </ul>
+    </details>
+  </main>
+
+  <footer class="pie">
+    <div class="wrap">
+      <p>Sitio informativo no oficial, elaborado con datos abiertos de <a href="https://www.datos.gov.co/" rel="noopener">datos.gov.co</a>. Las cifras dependen de lo que cada entidad reporta en SECOP II.</p>
+      <p><a href="https://github.com/jlzmontenegro/contratacion-valle-2026" rel="noopener">Código y datos en GitHub</a> · <a href="data/contratos.json">contratos.json</a> · <a href="data/depuracion.json">depuracion.json</a></p>
+    </div>
+  </footer>
+
+  <div class="tip" id="tip" role="tooltip" hidden></div>
+
+  <dialog class="detalle" id="detalle" aria-labelledby="d-titulo">
+    <div class="detalle-head">
+      <h2 id="d-titulo">Contrato</h2>
+      <button type="button" class="cerrar" id="d-cerrar" aria-label="Cerrar">×</button>
+    </div>
+    <div id="d-cuerpo"></div>
+  </dialog>
+</body>
+</html>
