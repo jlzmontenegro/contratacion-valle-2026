@@ -34,13 +34,22 @@ async function enLotes(ids, fn, n = 50) {
 
 (async () => {
   fs.mkdirSync(OUT, { recursive: true });
-  const guardar = (f, d) => { fs.writeFileSync(path.join(OUT, f), JSON.stringify(d)); console.log(f, Array.isArray(d) ? d.length : ''); };
+  // Todo se descarga primero y solo se escribe al final, para no dejar archivos a medias si algo falla
+  const salida = {};
+  const guardar = (f, d) => { salida[f] = d; console.log(f, Array.isArray(d) ? d.length : ''); };
+  const previo = (f) => { try { return JSON.parse(fs.readFileSync(path.join(OUT, f), 'utf8')); } catch { return null; } };
 
   // 1. Contratos SECOP II (una fila por contrato): firmados desde 2024, sin firma, o vigentes en 2024 o después
   const contratos = await q('jbjy-vk9h', {
     $where: `documento_proveedor in (${lista(NITS)}) AND (fecha_de_firma >= '2024-01-01' OR fecha_de_firma IS NULL OR fecha_de_fin_del_contrato >= '2024-01-01')`,
     $limit: '50000'
   });
+  // Protección: si la API devuelve bastantes menos contratos que la última descarga, probablemente
+  // respondió incompleto; se cancela para no publicar cifras recortadas (FORZAR=1 lo omite).
+  const antes = (previo('contratos.json') || []).length;
+  if (antes && contratos.length < antes * 0.9 && !process.env.FORZAR) {
+    throw new Error(`La descarga trajo ${contratos.length} contratos y la anterior tenía ${antes}. Se cancela para no publicar datos incompletos.`);
+  }
   guardar('contratos.json', contratos);
 
   // 2. Procesos de los contratos sin fecha de firma (para fechar los adjudicados pendientes de firma)
@@ -59,4 +68,7 @@ async function enLotes(ids, fn, n = 50) {
   // 4. Fecha de actualización del dataset en datos.gov.co
   const meta = await obtener('https://www.datos.gov.co/api/views/jbjy-vk9h.json');
   guardar('meta.json', { dataset_actualizado: new Date(meta.rowsUpdatedAt * 1000).toISOString(), descargado: new Date().toISOString() });
+
+  for (const [f, d] of Object.entries(salida)) fs.writeFileSync(path.join(OUT, f), JSON.stringify(d));
+  console.log('Descarga completa en', OUT);
 })().catch((e) => { console.error(e); process.exit(1); });

@@ -1,0 +1,49 @@
+# Actualiza todos los días los datos del tablero desde datos.gov.co (SECOP II) y los publica en GitHub Pages.
+name: Actualizar datos de SECOP II
+
+on:
+  schedule:
+    # 23:00 UTC = 6:00 p. m. hora de Colombia, después de la actualización diaria del dataset en datos.gov.co
+    - cron: '0 23 * * *'
+  workflow_dispatch: # botón "Run workflow" para actualizar a mano
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: actualizar-datos
+  cancel-in-progress: false
+
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Descargar datos de datos.gov.co
+        run: node scripts/fetch.js
+
+      - name: Depurar y generar los datos del sitio
+        run: node scripts/build.js
+
+      - name: Publicar los cambios
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data_raw docs/data
+          if git diff --cached --quiet; then
+            echo "Sin cambios en los datos."
+            exit 0
+          fi
+          git commit -m "Actualiza datos de SECOP II ($(date -u +%Y-%m-%d))"
+          git push
+          # Pide a GitHub Pages que vuelva a publicar el sitio con los datos nuevos
+          gh api -X POST "repos/${GITHUB_REPOSITORY}/pages/builds" --silent || echo "No se pudo pedir la publicación; se hará con el siguiente cambio."

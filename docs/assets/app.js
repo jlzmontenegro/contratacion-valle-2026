@@ -698,7 +698,7 @@
   }).observe(document.querySelector('main'));
 
   const corte = D.meta.corte_datos.slice(0, 10), gen = D.meta.descargado.slice(0, 10);
-  $('#corte').textContent = `Datos de SECOP II actualizados en datos.gov.co el ${fecha(corte)} · descargados el ${fecha(gen)}`;
+  $('#corte').textContent = `Datos de SECOP II actualizados en datos.gov.co el ${fecha(corte)} · última descarga: ${fecha(gen)} · el sitio se actualiza todos los días`;
   leerURL();
   pintarDepuracion();
   render();

@@ -197,6 +197,8 @@ const modificaciones = MODS.filter((m) => ids.has(m.id_contrato) && ANIOS.includ
   .map((m) => ({ id: m.id_contrato, fecha: d10(m.fecharegistro), tipo: m.tipo, descripcion: limpio(m.descripcion) }))
   .sort((a, b) => a.fecha.localeCompare(b.fecha));
 
+if (!rows.length) throw new Error('La depuración no dejó ningún contrato: no se publican datos vacíos.');
+
 // ---------- Salida ----------
 fs.mkdirSync(OUT, { recursive: true });
 const orden = Object.keys(REGLAS);

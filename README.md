@@ -28,7 +28,11 @@ Se puede ver cada año por separado o los tres juntos, con una gráfica que comp
 3. Duplicados: mismo proceso y misma referencia; o contrato reemplazado (misma entidad, contratista, valor y objeto, con menos de 90 días de diferencia; incluye copias sin firma de contratos que sí se firmaron). Se conserva el registro vigente.
 4. Periodo 2024–2026, año por año: firmados en el año, adjudicados sin firma con proceso del año, y contratos firmados antes que siguen vigentes ese año (no cuentan como vigentes los terminados anticipadamente o cerrados antes de ese año). Los adjudicados sin firma de procesos anteriores a 2024 quedan fuera.
 
-## Actualizar los datos
+## Actualización automática
+
+La tarea [Actualizar datos de SECOP II](.github/workflows/actualizar-datos.yml) corre todos los días a las 6:00 p. m. (hora de Colombia): descarga los datos, los depura y publica el sitio si algo cambió. Si datos.gov.co falla o devuelve bastantes menos contratos que la vez anterior, la tarea se detiene y el sitio conserva los últimos datos buenos. También se puede correr a mano desde la pestaña **Actions** del repositorio, con el botón **Run workflow**.
+
+## Actualizar los datos a mano
 
 Requiere Node.js 18 o superior, sin dependencias.
 
