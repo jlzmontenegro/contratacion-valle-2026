@@ -633,7 +633,19 @@
   // ---------- Depuración ----------
   function pintarDepuracion() {
     const m = D.meta;
-    $('#dep-resumen').innerHTML = `Se descargaron <b>${nf.format(m.registros_descargados)}</b> registros de SECOP II para los cuatro contratistas. Quedan <b>${nf.format(m.contratos_publicados)}</b> contratos del periodo ${RANGO}. Las reglas de depuración excluyeron <b>${nf.format(m.registros_excluidos)}</b> registros${m.fuera_de_periodo ? `; los otros ${nf.format(m.fuera_de_periodo)} son contratos que terminaron antes de ${ANIOS[0]}` : ''}.`;
+    $('#dep-resumen').innerHTML = `Se descargaron <b>${nf.format(m.registros_descargados)}</b> registros de SECOP II con los cuatro contratistas, de cualquier entidad contratante. Las reglas de depuración excluyeron <b>${nf.format(m.registros_excluidos)}</b>${m.fuera_de_periodo ? ` y otros ${nf.format(m.fuera_de_periodo)} terminaron antes de ${ANIOS[0]}` : ''}, así que la base queda con <b>${nf.format(m.contratos_publicados)}</b> contratos. Esos ${nf.format(m.contratos_publicados)} suman <b>todas las entidades y todos los periodos</b>; las cifras de arriba muestran solo lo que coincide con los filtros elegidos:`;
+    // Desglose de la base completa por tipo de entidad y periodo
+    const TIPOS = [
+      ['Gobernación del Valle', 'Gobernación (sector central)'],
+      ['Entidad departamental', 'Entidades departamentales'],
+      ['Otra entidad pública', 'Otras entidades públicas']
+    ];
+    const enRango = (r) => ANIOS.includes(r.anio);
+    const fila = (lbl, a, cls = '') => `<tr class="${cls}"><th scope="row">${lbl}</th><td>${nf.format(a.filter(enRango).length)}</td><td>${nf.format(a.filter((r) => !enRango(r)).length)}</td><td><b>${nf.format(a.length)}</b></td></tr>`;
+    $('#dep-tabla').innerHTML = `
+      <thead><tr><th scope="col">Entidad contratante</th><th scope="col">Firmados o adjudicados ${RANGO}</th><th scope="col">Firmados antes, aún vigentes</th><th scope="col">Total</th></tr></thead>
+      <tbody>${TIPOS.map(([k, l]) => fila(l, D.contratos.filter((r) => r.ambito === k))).join('')}</tbody>
+      <tfoot>${fila('Total de la base', D.contratos, 'total')}</tfoot>`;
     $('#dep-grid').innerHTML = m.reglas.map((r) => {
       const totales = r.registros - r.parciales;
       const detalle = [
@@ -648,6 +660,21 @@
         <span class="tip-s">${esc(e.estado)} · ${cop(e.valor)}${e.fecha ? ` · firmado ${fecha(e.fecha)}` : ''}${e.detalle ? ` · ${esc(e.detalle)}` : ''}</span></li>`).join('');
   }
 
+  // Cuántos de la base completa se ven con los filtros actuales
+  function pintarVista(rows) {
+    const total = D.contratos.length;
+    $('#dep-vista').innerHTML = rows.length === total
+      ? `Con los filtros actuales se ven los <b>${nf.format(total)}</b> contratos de la base.`
+      : `Con los filtros actuales se ven <b>${nf.format(rows.length)}</b> de los ${nf.format(total)} contratos. <button type="button" class="btn-link" id="ver-todos">Ver los ${nf.format(total)}</button>`;
+  }
+  $('#dep-vista').addEventListener('click', (e) => {
+    if (!e.target.closest('#ver-todos')) return;
+    Object.assign(S, DEF, { anio: 'todos', ambito: 'todas', corte: 'todos' });
+    limite = 30;
+    render();
+    $('#resumen').scrollIntoView({ behavior: 'smooth', block: 'center' });
+  });
+
   // ---------- Render ----------
   let ultimoAncho = 0;
   function graficas(rows) { grafParticipacion(); grafTiempo(rows); grafAnual(); grafEntidades(); grafDistribucion(rows); }
@@ -658,6 +685,7 @@
     pintarKPI(rows);
     graficas(rows);
     pintarTabla(rows);
+    pintarVista(rows);
     escribirURL();
     ultimoAncho = document.querySelector('main').clientWidth;
   }

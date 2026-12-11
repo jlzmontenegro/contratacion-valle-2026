@@ -432,3 +432,20 @@ main { padding: 16px 0 28px; display: grid; gap: 14px; }
 @media (min-width: 1100px) {
   .anios { grid-template-columns: auto minmax(0, 520px); justify-content: start; align-items: center; gap: 14px; }
 }
+
+/* ---------- Desglose de la base (sección de depuración) ---------- */
+.dep-tabla-wrap { margin-top: 12px; overflow-x: auto; border: 1px solid var(--border); border-radius: 12px; }
+.dep-tabla { width: 100%; border-collapse: collapse; font-size: 0.84rem; }
+.dep-tabla th, .dep-tabla td { padding: 8px 10px; border-bottom: 1px solid var(--grid); text-align: right; font-variant-numeric: tabular-nums; }
+.dep-tabla thead th { font-size: 0.72rem; font-weight: 650; color: var(--ink-2); vertical-align: bottom; background: var(--plane); }
+.dep-tabla th[scope="row"], .dep-tabla thead th:first-child { text-align: left; font-weight: 600; }
+.dep-tabla tbody tr:last-child th, .dep-tabla tbody tr:last-child td { border-bottom: 0; }
+.dep-tabla tfoot th, .dep-tabla tfoot td { border-top: 1px solid var(--axis); border-bottom: 0; font-weight: 700; }
+.dep-vista { margin: 12px 0 0; padding: 10px 12px; border-radius: 10px; background: var(--hover); font-size: 0.88rem; }
+.dep-vista .btn-link { padding: 2px 0; margin-left: 6px; white-space: nowrap; }
+.dep-tabla td { white-space: nowrap; }
+@media (max-width: 559px) {
+  .dep-tabla { font-size: 0.8rem; }
+  .dep-tabla th, .dep-tabla td { padding: 7px 6px; }
+}
+.dep-reglas { margin: 18px 0 0; }
