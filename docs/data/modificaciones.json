@@ -5398,5 +5398,53 @@
   "fecha": "2026-12-10",
   "tipo": "Suspensión",
   "descripcion": "Se reactiva el contrato para ampliar la suspensión"
+ },
+ {
+  "id": "CO1.PCCNTR.8553742",
+  "fecha": "2026-12-10",
+  "tipo": "Modificacion General",
+  "descripcion": "Mediante otrosi 3 se prorroga el contrato hasta el 31 de marzo de 2027 y se adicionan recursos"
+ },
+ {
+  "id": "CO1.PCCNTR.9106911",
+  "fecha": "2026-12-10",
+  "tipo": "Modificacion General",
+  "descripcion": "Aclaración a la modificación 003 por error gramatical involuntario."
+ },
+ {
+  "id": "CO1.PCCNTR.8529891",
+  "fecha": "2026-12-11",
+  "tipo": "Modificacion General",
+  "descripcion": "Se realiza anexo del CDP vigencia 2026"
+ },
+ {
+  "id": "CO1.PCCNTR.8529891",
+  "fecha": "2026-12-11",
+  "tipo": "No definido",
+  "descripcion": "Sin Descripción"
+ },
+ {
+  "id": "CO1.PCCNTR.8529891",
+  "fecha": "2026-12-11",
+  "tipo": "Modificacion General",
+  "descripcion": "SE realiza anexo del CDP vigencia 2026"
+ },
+ {
+  "id": "CO1.PCCNTR.8529891",
+  "fecha": "2026-12-11",
+  "tipo": "Suspensión",
+  "descripcion": "se realiza y anexa reinicio de interventoria"
+ },
+ {
+  "id": "CO1.PCCNTR.9248820",
+  "fecha": "2026-12-14",
+  "tipo": "Modificacion General",
+  "descripcion": "SE ENVÍA ACTA DE LIQUIDACIÓN PARA SU CONOCIMIENTO Y FINES PERTINENTES. LAS OBLIGACIONES CONTRACTUALES SE CUMPLIERON A CABALIDAD POR LAS PARTES."
+ },
+ {
+  "id": "CO1.PCCNTR.9280443",
+  "fecha": "2026-12-14",
+  "tipo": "Modificacion General",
+  "descripcion": "SE ENVÍA ACTA DE LIQUIDACIÓN PARA SU CONOCIMIENTO Y FINES PERTINENTES. LAS OBLIGACIONES CONTRACTUALES SE CUMPLIERON A CABALIDAD POR LAS PARTES."
  }
 ]
