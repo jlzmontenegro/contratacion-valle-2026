@@ -5388,12 +5388,6 @@
   "descripcion": "Mediante el Otrosí No. 03 al Contrato Interadministrativo No. 1.360.17.17-8431 de 2025, suscrito con la Fundación Universidad del Valle, se adicionan recursos por valor de $469.124.802, quedando un valor total de $889.124.801. Se modifican las cláusulas segunda (actividades específicas y alcance del contrato), tercera (valor), cuarta (forma de pago), novena (obligaciones específicas del contratista), décima tercera (disponibilidad presupuestal), décima octava (garantías y mecanismos de cobertura del riesgo) y vigésima novena (lugar de ejecución y domicilio contractual), ampliando el alcance de la interventoría integral a 104 nuevos frentes de mantenimiento rutinario mediante mingas, correspondientes a 387.500 metros lineales adicionales, y fortaleciendo el equipo profesional y logístico de interventoría. Se establece un pago anticipado de $188.191.599 para la vigencia 2026 y un saldo de $280.933.203 para la vigencia 2027, así como la actualización de las garantías y la incorporación de"
  },
  {
-  "id": "CO1.PCCNTR.8553742",
-  "fecha": "2026-12-10",
-  "tipo": "Modificacion General",
-  "descripcion": "Mediante otrosi 3 se prorroga el contrato hasta el 31 de marzo de 2027 y se adicionan recursos"
- },
- {
   "id": "CO1.PCCNTR.8555449",
   "fecha": "2026-12-10",
   "tipo": "Reactivación",
@@ -5404,6 +5398,12 @@
   "fecha": "2026-12-10",
   "tipo": "Suspensión",
   "descripcion": "Se reactiva el contrato para ampliar la suspensión"
+ },
+ {
+  "id": "CO1.PCCNTR.8553742",
+  "fecha": "2026-12-10",
+  "tipo": "Modificacion General",
+  "descripcion": "Mediante otrosi 3 se prorroga el contrato hasta el 31 de marzo de 2027 y se adicionan recursos"
  },
  {
   "id": "CO1.PCCNTR.9106911",
@@ -5436,6 +5436,12 @@
   "descripcion": "se realiza y anexa reinicio de interventoria"
  },
  {
+  "id": "CO1.PCCNTR.8548975",
+  "fecha": "2026-12-14",
+  "tipo": "Modificacion General",
+  "descripcion": "POR SOLICITUD DEL CONTRATISTA SE HACE NECESARIO PRORROGAR EL PRESENTE CONTRATO HAS EL DIA 26/02/2027"
+ },
+ {
   "id": "CO1.PCCNTR.9248820",
   "fecha": "2026-12-14",
   "tipo": "Modificacion General",
@@ -5446,5 +5452,35 @@
   "fecha": "2026-12-14",
   "tipo": "Modificacion General",
   "descripcion": "SE ENVÍA ACTA DE LIQUIDACIÓN PARA SU CONOCIMIENTO Y FINES PERTINENTES. LAS OBLIGACIONES CONTRACTUALES SE CUMPLIERON A CABALIDAD POR LAS PARTES."
+ },
+ {
+  "id": "CO1.PCCNTR.8555449",
+  "fecha": "2026-12-15",
+  "tipo": "Suspensión",
+  "descripcion": "SE REACTIVA EL CONTRATO PARA VOLVER A SUSPENDER"
+ },
+ {
+  "id": "CO1.PCCNTR.8555449",
+  "fecha": "2026-12-15",
+  "tipo": "Reactivación",
+  "descripcion": "SE SUSPENDE EL CONTRATO HASTA EL 21 DE DICIEMBRE 2026 DEBIDO QUE SE SIGUE ESTUDIANDO LA ADICION DEL CONTRATO DE OBRA"
+ },
+ {
+  "id": "CO1.PCCNTR.10168502",
+  "fecha": "2026-12-15",
+  "tipo": "Modificacion General",
+  "descripcion": "Sin Descripción"
+ },
+ {
+  "id": "CO1.PCCNTR.8562874",
+  "fecha": "2026-12-15",
+  "tipo": "Conclusion",
+  "descripcion": "cierre y fin de contrato"
+ },
+ {
+  "id": "CO1.PCCNTR.9809562",
+  "fecha": "2026-12-16",
+  "tipo": "Modificacion General",
+  "descripcion": "Se requiere realizar adición al convenio en atención a garantizar el cumplimiento de las actividades"
  }
 ]
