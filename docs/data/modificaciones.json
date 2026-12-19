@@ -1398,16 +1398,16 @@
   "descripcion": "SE ADJUNTA - AJUSTE-OTROSI-PRORROGA - C-025-2024 FUNDACION UNIVERSIDAD DEL VALLE"
  },
  {
-  "id": "CO1.PCCNTR.6505028",
-  "fecha": "2025-03-17",
-  "tipo": "No definido",
-  "descripcion": "ACTA DE TERMINACIÓN Y LIQUIDACIÓN CONVENIO INTERADMINISTRATIVO MUTUO ACUERDO"
- },
- {
   "id": "CO1.PCCNTR.6921364",
   "fecha": "2025-03-17",
   "tipo": "No definido",
   "descripcion": "ACTA DE TEMRINACIÓN Y LIQUIDACIÓN CONVENIO INTERADMINISTRATIVO MUTUO ACUERDO"
+ },
+ {
+  "id": "CO1.PCCNTR.6505028",
+  "fecha": "2025-03-17",
+  "tipo": "No definido",
+  "descripcion": "ACTA DE TERMINACIÓN Y LIQUIDACIÓN CONVENIO INTERADMINISTRATIVO MUTUO ACUERDO"
  },
  {
   "id": "CO1.PCCNTR.6573064",
@@ -2916,16 +2916,16 @@
   "descripcion": "modificación por adición de valor en actividades de apoyo a eventos y cantadores de rio."
  },
  {
-  "id": "CO1.PCCNTR.8403952",
-  "fecha": "2025-10-31",
-  "tipo": "Modificacion General",
-  "descripcion": "En atencion a la justificacion emitida por parte del apoyo a la supervision del convenio, avalada por la ordenadora del gasto se procede a adicionar el mismo en la suma de $405.000.000.0000"
- },
- {
   "id": "CO1.PCCNTR.7615900",
   "fecha": "2025-10-31",
   "tipo": "Adicion en el valor",
   "descripcion": "Con OTROSI 2 se adiciona valor al contrato (Ver anexos)."
+ },
+ {
+  "id": "CO1.PCCNTR.8403952",
+  "fecha": "2025-10-31",
+  "tipo": "Modificacion General",
+  "descripcion": "En atencion a la justificacion emitida por parte del apoyo a la supervision del convenio, avalada por la ordenadora del gasto se procede a adicionar el mismo en la suma de $405.000.000.0000"
  },
  {
   "id": "CO1.PCCNTR.8519410",
@@ -3048,16 +3048,16 @@
   "descripcion": "Se adiciona el contrato de conformidad a lo establecido en el informe de supervisión"
  },
  {
-  "id": "CO1.PCCNTR.8555013",
-  "fecha": "2025-11-20",
-  "tipo": "Modificacion General",
-  "descripcion": "Por medio de la presente, se anexa el documento de propuesta del contratista que refleja las condiciones presupuestales acordadas por las partes, sustituyendo el documento de propuesta publicado inicialmente, el cual no corresponde a la versión actualizada al momento de la celebración del contrato."
- },
- {
   "id": "CO1.PCCNTR.8197525",
   "fecha": "2025-11-20",
   "tipo": "Modificacion General",
   "descripcion": "A través del presente se adiciona al valor del contrato la suma de $1.395.672.848, y se modificar la cláusula 2) VALOR TOTAL DEL CONTRATO, de conformidad con la solicitud adjunta, la cual hace parte integral del trámite."
+ },
+ {
+  "id": "CO1.PCCNTR.8555013",
+  "fecha": "2025-11-20",
+  "tipo": "Modificacion General",
+  "descripcion": "Por medio de la presente, se anexa el documento de propuesta del contratista que refleja las condiciones presupuestales acordadas por las partes, sustituyendo el documento de propuesta publicado inicialmente, el cual no corresponde a la versión actualizada al momento de la celebración del contrato."
  },
  {
   "id": "CO1.PCCNTR.7862067",
@@ -3078,16 +3078,16 @@
   "descripcion": "Se requiere modificar la CLAUSULA PRIMERA OBJETO Y ALCANCE literales COMUNA 1, 11, 15 y 21 y corregimientos GOLONDRINAS Y NAVARRO del convenio y la PROPUESTA ECONOMICA DE RECREAVALLE, mediante dicha modificación se realiza el ajuste de las cantidades inicialmente proyectadas de algunos ítems para la ejecución de las actividades del convenio, conforme a las necesidades identificadas por la comunidad beneficiaria, con el propósito de optimizar los recursos y garantizar el cumplimiento de los objetivos establecidos y teniendo en cuenta que no se afectan ni las líneas de inversión ni el valor total del presupuesto inicialmente pactado en el convenio."
  },
  {
-  "id": "CO1.PCCNTR.6505028",
-  "fecha": "2025-11-25",
-  "tipo": "Conclusion",
-  "descripcion": "CIERRE DEL EXPEDIENTE CONTRACTUAL POR TERMINO DE PLAZO DE EJECUCION Y CUMPLIMIENTO DEL OBJETO DEL CONTRATO"
- },
- {
   "id": "CO1.PCCNTR.6921364",
   "fecha": "2025-11-25",
   "tipo": "Conclusion",
   "descripcion": "Sin Descripción"
+ },
+ {
+  "id": "CO1.PCCNTR.6505028",
+  "fecha": "2025-11-25",
+  "tipo": "Conclusion",
+  "descripcion": "CIERRE DEL EXPEDIENTE CONTRACTUAL POR TERMINO DE PLAZO DE EJECUCION Y CUMPLIMIENTO DEL OBJETO DEL CONTRATO"
  },
  {
   "id": "CO1.PCCNTR.6573064",
@@ -3684,16 +3684,16 @@
   "descripcion": "Por medio de la presente modificación se adelanta la publicación del otrosí No. 1 de modificación al contrato interadministrativo No. IND-25-3923, actualizando e incorporando el certificado de disponibilidad presupuestal que ampara los recursos de la vigencia 2026."
  },
  {
-  "id": "CO1.PCCNTR.9269963",
-  "fecha": "2026-02-12",
-  "tipo": "Modificacion General",
-  "descripcion": "ACLARATORIA DE POLIZAS DE GARANTIAS"
- },
- {
   "id": "CO1.PCCNTR.8558676",
   "fecha": "2026-02-12",
   "tipo": "Modificacion General",
   "descripcion": "Mediante la presente modificación se procede a la publicación del Otrosí No. 1 al Contrato Interadministrativo No. IND-25-3924, con el propósito de incorporar en la Cláusula Sexta los Certificados de Disponibilidad Presupuestal correspondientes a la vigencia fiscal 2026y corrección de fecha de CDP."
+ },
+ {
+  "id": "CO1.PCCNTR.9269963",
+  "fecha": "2026-02-12",
+  "tipo": "Modificacion General",
+  "descripcion": "ACLARATORIA DE POLIZAS DE GARANTIAS"
  },
  {
   "id": "CO1.PCCNTR.8557797",
@@ -3810,6 +3810,12 @@
   "descripcion": "ACLARAR y precisar las condiciones de ejecución del ITEM 162"
  },
  {
+  "id": "CO1.PCCNTR.9227904",
+  "fecha": "2026-03-13",
+  "tipo": "Modificacion General",
+  "descripcion": "SE REALIZA ACLARACION TECNICA DEL CONTRATO EN EL ITEM 162"
+ },
+ {
   "id": "CO1.PCCNTR.7437410",
   "fecha": "2026-03-13",
   "tipo": "Conclusion",
@@ -3820,12 +3826,6 @@
   "fecha": "2026-03-13",
   "tipo": "No definido",
   "descripcion": "SE TERMINA Y LIQUIDA EL CONTRATO POR EXPIRACION DEL PLAZO CONTRACTUAL."
- },
- {
-  "id": "CO1.PCCNTR.9227904",
-  "fecha": "2026-03-13",
-  "tipo": "Modificacion General",
-  "descripcion": "SE REALIZA ACLARACION TECNICA DEL CONTRATO EN EL ITEM 162"
  },
  {
   "id": "CO1.PCCNTR.9227904",
@@ -5478,9 +5478,33 @@
   "descripcion": "cierre y fin de contrato"
  },
  {
+  "id": "CO1.PCCNTR.8558676",
+  "fecha": "2026-12-16",
+  "tipo": "Adicion en el valor",
+  "descripcion": "Mediante la presente modificación se procede a la publicación del Otrosí No. 3 al Contrato Interadministrativo No. IND-25-3924, con el propósito de realizar la modificación de la cláusula sexta en cuanto a la adición presupuestal por un valor total de TREINTA MILLONES CIENTO CUARENTA Y OCHO MIL SEISCIENTOS CINCUENTA Y SEIS PESOS M/CTE ($30.148.656)."
+ },
+ {
   "id": "CO1.PCCNTR.9809562",
   "fecha": "2026-12-16",
   "tipo": "Modificacion General",
   "descripcion": "Se requiere realizar adición al convenio en atención a garantizar el cumplimiento de las actividades"
+ },
+ {
+  "id": "CO1.PCCNTR.10043668",
+  "fecha": "2026-12-16",
+  "tipo": "Modificacion General",
+  "descripcion": "Se realiza modificación al convenio interadministrativo conforme a la justificación adjunta."
+ },
+ {
+  "id": "CO1.PCCNTR.9973790",
+  "fecha": "2026-12-17",
+  "tipo": "Reactivación",
+  "descripcion": "La ejecución se reanudará automáticamente el 14 de enero de 2027, contando con un plazo remanente de catorce (14) días calendario hasta el 27 de enero de 2027. Esta medida no obedece a incumplimientos del contratista, no altera el objeto ni el valor contractual ($2.000.443.860,00) y exige la correspondiente ampliación de vigencias en las pólizas de garantía."
+ },
+ {
+  "id": "CO1.PCCNTR.9973790",
+  "fecha": "2026-12-17",
+  "tipo": "Modificacion General",
+  "descripcion": "La presente modificación es de carácter bilateral y se fundamenta en el principio de la autonomía de la voluntad de las partes (artículos 13, 32, 40 y 41 de la Ley 80 de 1993 y artículo 1602 del Código Civil). Asimismo, cumple con los criterios establecidos por la Sala de Consulta y Servicio Civil del Consejo de Estado (Concepto 2263 del 13 de agosto de 2015"
  }
 ]
