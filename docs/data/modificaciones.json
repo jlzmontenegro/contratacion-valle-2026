@@ -2712,16 +2712,16 @@
   "descripcion": "Se adiciona el contrato por valor de $36.000.000 de conformidad a lo informado por el supervisor."
  },
  {
-  "id": "CO1.PCCNTR.7615900",
-  "fecha": "2025-10-08",
-  "tipo": "Adicion en el valor",
-  "descripcion": "Con OTROSI se adiciona valor al contrato (Ver anexos)."
- },
- {
   "id": "CO1.PCCNTR.7425455",
   "fecha": "2025-10-08",
   "tipo": "No definido",
   "descripcion": "TENIENDO EN CUENTA LA TERMINACION ANTICIPADA POR MUTUO ACUERDO EL 16 DE SEPTIEMBRE DE 2025 CONFORME CONSTA EN LA MODIFIACION DEBIDMAENTE APROBADA EN LA PLATAFORMA DE SECOP II, SE HACE NECESARIO LIQUIDAR EL CONTRATO INTERADMINISTRATIVO No. 1.120.17-17-2604 , como en efecto aqui se hace, publicando el ACTA DE LIQUIDACION y aprobado por las partes."
+ },
+ {
+  "id": "CO1.PCCNTR.7615900",
+  "fecha": "2025-10-08",
+  "tipo": "Adicion en el valor",
+  "descripcion": "Con OTROSI se adiciona valor al contrato (Ver anexos)."
  },
  {
   "id": "CO1.PCCNTR.8389762",
@@ -2916,16 +2916,16 @@
   "descripcion": "modificación por adición de valor en actividades de apoyo a eventos y cantadores de rio."
  },
  {
-  "id": "CO1.PCCNTR.7615900",
-  "fecha": "2025-10-31",
-  "tipo": "Adicion en el valor",
-  "descripcion": "Con OTROSI 2 se adiciona valor al contrato (Ver anexos)."
- },
- {
   "id": "CO1.PCCNTR.8403952",
   "fecha": "2025-10-31",
   "tipo": "Modificacion General",
   "descripcion": "En atencion a la justificacion emitida por parte del apoyo a la supervision del convenio, avalada por la ordenadora del gasto se procede a adicionar el mismo en la suma de $405.000.000.0000"
+ },
+ {
+  "id": "CO1.PCCNTR.7615900",
+  "fecha": "2025-10-31",
+  "tipo": "Adicion en el valor",
+  "descripcion": "Con OTROSI 2 se adiciona valor al contrato (Ver anexos)."
  },
  {
   "id": "CO1.PCCNTR.8519410",
@@ -3582,16 +3582,16 @@
   "descripcion": "Otro si No. 2 por medio del cual adiciona Para la Vigencia 2026 los certificado de disponibilidad presupuestal certificado de disponibilidad presupuestal No. 6400001251 y No. 6400001249"
  },
  {
-  "id": "CO1.PCCNTR.8005009",
-  "fecha": "2026-01-23",
-  "tipo": "Modificacion General",
-  "descripcion": "Otro si No. 2 por medio del cual adiciona Para la Vigencia 2026 los certificado de disponibilidad presupuestal certificado de disponibilidad presupuestal No. 6400001251 y No. 6400001249."
- },
- {
   "id": "CO1.PCCNTR.8464310",
   "fecha": "2026-01-23",
   "tipo": "Modificacion General",
   "descripcion": "Mediante el presente Otrosí se incorpora el CDP correspondiente a la vigencia 2026 y se ajusta la cláusula de apropiación presupuestal, sin que ello implique modificación del objeto ni desnaturalización del contrato"
+ },
+ {
+  "id": "CO1.PCCNTR.8005009",
+  "fecha": "2026-01-23",
+  "tipo": "Modificacion General",
+  "descripcion": "Otro si No. 2 por medio del cual adiciona Para la Vigencia 2026 los certificado de disponibilidad presupuestal certificado de disponibilidad presupuestal No. 6400001251 y No. 6400001249."
  },
  {
   "id": "CO1.PCCNTR.8512727",
@@ -4938,16 +4938,16 @@
   "descripcion": "LAS PARTES MANIFIESTAN QUE ACEPTAN LA LIQUIDACIÓN DEL CONVENIO- NRO. 300. 12.01.001-2025. A PARTIR DE LA FECHA DE SUSCRIPCIÓN DE LA PRESENTE ACTA Y SE LIBERAN MUTUAMENTE DE CUALQUIER OTRA OBLIGACIÓN QUE PUEDA DERIVARSE DEL NEGOCIO JURÍDICO EN MENCIÓN DECLARÁNDOSE A PAZ Y SALVO POR TODO CONCEPTO."
  },
  {
-  "id": "CO1.PCCNTR.7930382",
-  "fecha": "2026-10-23",
-  "tipo": "No definido",
-  "descripcion": "Sin Descripción"
- },
- {
   "id": "CO1.PCCNTR.9164834",
   "fecha": "2026-10-23",
   "tipo": "Modificacion General",
   "descripcion": "ADICIÓN Y PRÓRROGA DE ACUERDO CON LO JUSTIFCADO EN EL ACTA"
+ },
+ {
+  "id": "CO1.PCCNTR.7930382",
+  "fecha": "2026-10-23",
+  "tipo": "No definido",
+  "descripcion": "Sin Descripción"
  },
  {
   "id": "CO1.PCCNTR.9698760",
@@ -5382,12 +5382,6 @@
   "descripcion": "Que, como resultado del seguimiento efectuado por la supervisión y de la revisión de las condiciones técnicas, administrativas y financieras asociadas al desarrollo del convenio, se identificó que el término inicialmente establecido resulta insuficiente para garantizar la ejecución integral de las actividades previstas y el cumplimiento efectivo de los compromisos adquiridos por las partes, por consiguiente se hace necesario realizar la presente prorroga"
  },
  {
-  "id": "CO1.PCCNTR.8005009",
-  "fecha": "2026-12-10",
-  "tipo": "Modificacion General",
-  "descripcion": "Mediante el Otrosí No. 03 al Contrato Interadministrativo No. 1.360.17.17-8431 de 2025, suscrito con la Fundación Universidad del Valle, se adicionan recursos por valor de $469.124.802, quedando un valor total de $889.124.801. Se modifican las cláusulas segunda (actividades específicas y alcance del contrato), tercera (valor), cuarta (forma de pago), novena (obligaciones específicas del contratista), décima tercera (disponibilidad presupuestal), décima octava (garantías y mecanismos de cobertura del riesgo) y vigésima novena (lugar de ejecución y domicilio contractual), ampliando el alcance de la interventoría integral a 104 nuevos frentes de mantenimiento rutinario mediante mingas, correspondientes a 387.500 metros lineales adicionales, y fortaleciendo el equipo profesional y logístico de interventoría. Se establece un pago anticipado de $188.191.599 para la vigencia 2026 y un saldo de $280.933.203 para la vigencia 2027, así como la actualización de las garantías y la incorporación de"
- },
- {
   "id": "CO1.PCCNTR.8555449",
   "fecha": "2026-12-10",
   "tipo": "Reactivación",
@@ -5398,6 +5392,12 @@
   "fecha": "2026-12-10",
   "tipo": "Suspensión",
   "descripcion": "Se reactiva el contrato para ampliar la suspensión"
+ },
+ {
+  "id": "CO1.PCCNTR.8005009",
+  "fecha": "2026-12-10",
+  "tipo": "Modificacion General",
+  "descripcion": "Mediante el Otrosí No. 03 al Contrato Interadministrativo No. 1.360.17.17-8431 de 2025, suscrito con la Fundación Universidad del Valle, se adicionan recursos por valor de $469.124.802, quedando un valor total de $889.124.801. Se modifican las cláusulas segunda (actividades específicas y alcance del contrato), tercera (valor), cuarta (forma de pago), novena (obligaciones específicas del contratista), décima tercera (disponibilidad presupuestal), décima octava (garantías y mecanismos de cobertura del riesgo) y vigésima novena (lugar de ejecución y domicilio contractual), ampliando el alcance de la interventoría integral a 104 nuevos frentes de mantenimiento rutinario mediante mingas, correspondientes a 387.500 metros lineales adicionales, y fortaleciendo el equipo profesional y logístico de interventoría. Se establece un pago anticipado de $188.191.599 para la vigencia 2026 y un saldo de $280.933.203 para la vigencia 2027, así como la actualización de las garantías y la incorporación de"
  },
  {
   "id": "CO1.PCCNTR.8553742",
@@ -5494,6 +5494,12 @@
   "fecha": "2026-12-16",
   "tipo": "Modificacion General",
   "descripcion": "Se realiza modificación al convenio interadministrativo conforme a la justificación adjunta."
+ },
+ {
+  "id": "CO1.PCCNTR.10145595",
+  "fecha": "2026-12-17",
+  "tipo": "Modificacion General",
+  "descripcion": "La supervisión sugiere que el porcentaje inicialmente pactado se reduzca al veinte por ciento (20%) y se aplique únicamente sobre los bienes relacionados en el cuadro contenido en el documento de justificación de la presente modificación (el cual hace parte integral de la misma), por un valor neto total de CUATROCIENTOS CINCUENTA Y CUATRO MILLONES DOSCIENTOS ONCE MIL SEISCIENTOS CUARENTA Y DOS PESOS MICTE ($454.21 1.642,00), 10 cual equivale a un anticipo de NOVENTA MILLONES OCHOCIENTOS CUARENTA Y DOS MIL TRESCIENTOS VEINTIOCHO PESOS MICTE ($90.842.328,00), condicionando el pago del saldo restante del contrato al avance de ejecución del mismo."
  },
  {
   "id": "CO1.PCCNTR.9973790",
