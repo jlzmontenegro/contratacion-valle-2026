@@ -3510,16 +3510,16 @@
   "descripcion": "SE SUSPENDE EL CONTRATO HASTA EL 30 DE ENERO 2026, ESTO DEBIDO QUE FALTA LA APROBACION DEL ICANH"
  },
  {
-  "id": "CO1.PCCNTR.8197359",
-  "fecha": "2025-12-30",
-  "tipo": "Reactivación",
-  "descripcion": "SE SUSPENDE EL CONTRATO HASTA EL 30 DE ENERO 2026, ESTO DEBIDO QUE SE REQUIERE APROBACION DEL CONSEJO DEPARTAMENTAL DE SALUD Y LA EVALUACION DE DESARROLO DE LA FACTIBILIDAD EXTERNAS DE UNOS PROYECTOS"
- },
- {
   "id": "CO1.PCCNTR.8562527",
   "fecha": "2025-12-30",
   "tipo": "Modificacion General",
   "descripcion": "PRORROGA"
+ },
+ {
+  "id": "CO1.PCCNTR.8197359",
+  "fecha": "2025-12-30",
+  "tipo": "Reactivación",
+  "descripcion": "SE SUSPENDE EL CONTRATO HASTA EL 30 DE ENERO 2026, ESTO DEBIDO QUE SE REQUIERE APROBACION DEL CONSEJO DEPARTAMENTAL DE SALUD Y LA EVALUACION DE DESARROLO DE LA FACTIBILIDAD EXTERNAS DE UNOS PROYECTOS"
  },
  {
   "id": "CO1.PCCNTR.3031409",
@@ -5382,18 +5382,6 @@
   "descripcion": "Que, como resultado del seguimiento efectuado por la supervisión y de la revisión de las condiciones técnicas, administrativas y financieras asociadas al desarrollo del convenio, se identificó que el término inicialmente establecido resulta insuficiente para garantizar la ejecución integral de las actividades previstas y el cumplimiento efectivo de los compromisos adquiridos por las partes, por consiguiente se hace necesario realizar la presente prorroga"
  },
  {
-  "id": "CO1.PCCNTR.8005009",
-  "fecha": "2026-12-10",
-  "tipo": "Modificacion General",
-  "descripcion": "Mediante el Otrosí No. 03 al Contrato Interadministrativo No. 1.360.17.17-8431 de 2025, suscrito con la Fundación Universidad del Valle, se adicionan recursos por valor de $469.124.802, quedando un valor total de $889.124.801. Se modifican las cláusulas segunda (actividades específicas y alcance del contrato), tercera (valor), cuarta (forma de pago), novena (obligaciones específicas del contratista), décima tercera (disponibilidad presupuestal), décima octava (garantías y mecanismos de cobertura del riesgo) y vigésima novena (lugar de ejecución y domicilio contractual), ampliando el alcance de la interventoría integral a 104 nuevos frentes de mantenimiento rutinario mediante mingas, correspondientes a 387.500 metros lineales adicionales, y fortaleciendo el equipo profesional y logístico de interventoría. Se establece un pago anticipado de $188.191.599 para la vigencia 2026 y un saldo de $280.933.203 para la vigencia 2027, así como la actualización de las garantías y la incorporación de"
- },
- {
-  "id": "CO1.PCCNTR.8553742",
-  "fecha": "2026-12-10",
-  "tipo": "Modificacion General",
-  "descripcion": "Mediante otrosi 3 se prorroga el contrato hasta el 31 de marzo de 2027 y se adicionan recursos"
- },
- {
   "id": "CO1.PCCNTR.8555449",
   "fecha": "2026-12-10",
   "tipo": "Reactivación",
@@ -5404,6 +5392,18 @@
   "fecha": "2026-12-10",
   "tipo": "Suspensión",
   "descripcion": "Se reactiva el contrato para ampliar la suspensión"
+ },
+ {
+  "id": "CO1.PCCNTR.8005009",
+  "fecha": "2026-12-10",
+  "tipo": "Modificacion General",
+  "descripcion": "Mediante el Otrosí No. 03 al Contrato Interadministrativo No. 1.360.17.17-8431 de 2025, suscrito con la Fundación Universidad del Valle, se adicionan recursos por valor de $469.124.802, quedando un valor total de $889.124.801. Se modifican las cláusulas segunda (actividades específicas y alcance del contrato), tercera (valor), cuarta (forma de pago), novena (obligaciones específicas del contratista), décima tercera (disponibilidad presupuestal), décima octava (garantías y mecanismos de cobertura del riesgo) y vigésima novena (lugar de ejecución y domicilio contractual), ampliando el alcance de la interventoría integral a 104 nuevos frentes de mantenimiento rutinario mediante mingas, correspondientes a 387.500 metros lineales adicionales, y fortaleciendo el equipo profesional y logístico de interventoría. Se establece un pago anticipado de $188.191.599 para la vigencia 2026 y un saldo de $280.933.203 para la vigencia 2027, así como la actualización de las garantías y la incorporación de"
+ },
+ {
+  "id": "CO1.PCCNTR.8553742",
+  "fecha": "2026-12-10",
+  "tipo": "Modificacion General",
+  "descripcion": "Mediante otrosi 3 se prorroga el contrato hasta el 31 de marzo de 2027 y se adicionan recursos"
  },
  {
   "id": "CO1.PCCNTR.9106911",
@@ -5469,7 +5469,7 @@
   "id": "CO1.PCCNTR.10168502",
   "fecha": "2026-12-15",
   "tipo": "Modificacion General",
-  "descripcion": "Sin Descripción"
+  "descripcion": "La entidad requiere ajustar la fecha de inicio de ejecución del contrato en cuestión, toda vez que por error de digitación se indicó una fecha que no correspondía."
  },
  {
   "id": "CO1.PCCNTR.8562874",
@@ -5530,5 +5530,23 @@
   "fecha": "2026-12-21",
   "tipo": "Suspensión",
   "descripcion": "SE REACTIVA EL CONTRATO, DEBIDO QUE SE AUTORIZO ADICIONAR Y PRORROGAR LA OBRA"
+ },
+ {
+  "id": "CO1.PCCNTR.10221511",
+  "fecha": "2026-12-21",
+  "tipo": "Reactivación",
+  "descripcion": "Se procede con la suspensión por los motivos expuestos en los documentos adjuntos al trámite. Desde el 21 de diciembre de 2026 hasta el 11 de enero de 2026."
+ },
+ {
+  "id": "CO1.PCCNTR.10274909",
+  "fecha": "2026-12-21",
+  "tipo": "Modificacion General",
+  "descripcion": "De acuerdo con la necesidad, se requiere modificar de las obligaciones 7, 8 y 10 de la cláusula segunda del Contrato Interadministrativo No. 1.09.19.18-17751 del 10 de diciembre de 2026, con el propósito de aclarar y corregir los errores meramente formales y de transcripción para la correcta interpretación y completitud del contrato, sin que ello incida en la esencia y materia del contrato."
+ },
+ {
+  "id": "CO1.PCCNTR.8139330",
+  "fecha": "2026-12-22",
+  "tipo": "Conclusion",
+  "descripcion": "CIERRE Y FIN DE PROCESO"
  }
 ]
