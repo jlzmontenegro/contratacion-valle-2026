@@ -1398,16 +1398,16 @@
   "descripcion": "SE ADJUNTA - AJUSTE-OTROSI-PRORROGA - C-025-2024 FUNDACION UNIVERSIDAD DEL VALLE"
  },
  {
-  "id": "CO1.PCCNTR.6921364",
-  "fecha": "2025-03-17",
-  "tipo": "No definido",
-  "descripcion": "ACTA DE TEMRINACIÓN Y LIQUIDACIÓN CONVENIO INTERADMINISTRATIVO MUTUO ACUERDO"
- },
- {
   "id": "CO1.PCCNTR.6505028",
   "fecha": "2025-03-17",
   "tipo": "No definido",
   "descripcion": "ACTA DE TERMINACIÓN Y LIQUIDACIÓN CONVENIO INTERADMINISTRATIVO MUTUO ACUERDO"
+ },
+ {
+  "id": "CO1.PCCNTR.6921364",
+  "fecha": "2025-03-17",
+  "tipo": "No definido",
+  "descripcion": "ACTA DE TEMRINACIÓN Y LIQUIDACIÓN CONVENIO INTERADMINISTRATIVO MUTUO ACUERDO"
  },
  {
   "id": "CO1.PCCNTR.6573064",
@@ -3078,16 +3078,16 @@
   "descripcion": "Se requiere modificar la CLAUSULA PRIMERA OBJETO Y ALCANCE literales COMUNA 1, 11, 15 y 21 y corregimientos GOLONDRINAS Y NAVARRO del convenio y la PROPUESTA ECONOMICA DE RECREAVALLE, mediante dicha modificación se realiza el ajuste de las cantidades inicialmente proyectadas de algunos ítems para la ejecución de las actividades del convenio, conforme a las necesidades identificadas por la comunidad beneficiaria, con el propósito de optimizar los recursos y garantizar el cumplimiento de los objetivos establecidos y teniendo en cuenta que no se afectan ni las líneas de inversión ni el valor total del presupuesto inicialmente pactado en el convenio."
  },
  {
-  "id": "CO1.PCCNTR.6921364",
-  "fecha": "2025-11-25",
-  "tipo": "Conclusion",
-  "descripcion": "Sin Descripción"
- },
- {
   "id": "CO1.PCCNTR.6505028",
   "fecha": "2025-11-25",
   "tipo": "Conclusion",
   "descripcion": "CIERRE DEL EXPEDIENTE CONTRACTUAL POR TERMINO DE PLAZO DE EJECUCION Y CUMPLIMIENTO DEL OBJETO DEL CONTRATO"
+ },
+ {
+  "id": "CO1.PCCNTR.6921364",
+  "fecha": "2025-11-25",
+  "tipo": "Conclusion",
+  "descripcion": "Sin Descripción"
  },
  {
   "id": "CO1.PCCNTR.6573064",
@@ -3684,16 +3684,16 @@
   "descripcion": "Por medio de la presente modificación se adelanta la publicación del otrosí No. 1 de modificación al contrato interadministrativo No. IND-25-3923, actualizando e incorporando el certificado de disponibilidad presupuestal que ampara los recursos de la vigencia 2026."
  },
  {
-  "id": "CO1.PCCNTR.8558676",
-  "fecha": "2026-02-12",
-  "tipo": "Modificacion General",
-  "descripcion": "Mediante la presente modificación se procede a la publicación del Otrosí No. 1 al Contrato Interadministrativo No. IND-25-3924, con el propósito de incorporar en la Cláusula Sexta los Certificados de Disponibilidad Presupuestal correspondientes a la vigencia fiscal 2026y corrección de fecha de CDP."
- },
- {
   "id": "CO1.PCCNTR.9269963",
   "fecha": "2026-02-12",
   "tipo": "Modificacion General",
   "descripcion": "ACLARATORIA DE POLIZAS DE GARANTIAS"
+ },
+ {
+  "id": "CO1.PCCNTR.8558676",
+  "fecha": "2026-02-12",
+  "tipo": "Modificacion General",
+  "descripcion": "Mediante la presente modificación se procede a la publicación del Otrosí No. 1 al Contrato Interadministrativo No. IND-25-3924, con el propósito de incorporar en la Cláusula Sexta los Certificados de Disponibilidad Presupuestal correspondientes a la vigencia fiscal 2026y corrección de fecha de CDP."
  },
  {
   "id": "CO1.PCCNTR.8557797",
@@ -5548,5 +5548,29 @@
   "fecha": "2026-12-22",
   "tipo": "Conclusion",
   "descripcion": "CIERRE Y FIN DE PROCESO"
+ },
+ {
+  "id": "CO1.PCCNTR.9973790",
+  "fecha": "2026-12-23",
+  "tipo": "No definido",
+  "descripcion": "Sin Descripción"
+ },
+ {
+  "id": "CO1.PCCNTR.9269963",
+  "fecha": "2026-12-24",
+  "tipo": "Modificacion General",
+  "descripcion": "OTROSI DE TIEMPO Y VALOR DE INTERVENTORIA DE OBRA"
+ },
+ {
+  "id": "CO1.PCCNTR.9269963",
+  "fecha": "2026-12-24",
+  "tipo": "Suspensión",
+  "descripcion": "REACTIVACION DE INTERVENTORIA DE CONTRATO DE OBRA"
+ },
+ {
+  "id": "CO1.PCCNTR.10044832",
+  "fecha": "2026-12-24",
+  "tipo": "Modificacion General",
+  "descripcion": "Conforme a la soliciutd del supervisor, se prorroga el contraro, acorde a los documentos adjuntos."
  }
 ]
