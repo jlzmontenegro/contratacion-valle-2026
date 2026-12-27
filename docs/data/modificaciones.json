@@ -2712,16 +2712,16 @@
   "descripcion": "Se adiciona el contrato por valor de $36.000.000 de conformidad a lo informado por el supervisor."
  },
  {
-  "id": "CO1.PCCNTR.7425455",
-  "fecha": "2025-10-08",
-  "tipo": "No definido",
-  "descripcion": "TENIENDO EN CUENTA LA TERMINACION ANTICIPADA POR MUTUO ACUERDO EL 16 DE SEPTIEMBRE DE 2025 CONFORME CONSTA EN LA MODIFIACION DEBIDMAENTE APROBADA EN LA PLATAFORMA DE SECOP II, SE HACE NECESARIO LIQUIDAR EL CONTRATO INTERADMINISTRATIVO No. 1.120.17-17-2604 , como en efecto aqui se hace, publicando el ACTA DE LIQUIDACION y aprobado por las partes."
- },
- {
   "id": "CO1.PCCNTR.7615900",
   "fecha": "2025-10-08",
   "tipo": "Adicion en el valor",
   "descripcion": "Con OTROSI se adiciona valor al contrato (Ver anexos)."
+ },
+ {
+  "id": "CO1.PCCNTR.7425455",
+  "fecha": "2025-10-08",
+  "tipo": "No definido",
+  "descripcion": "TENIENDO EN CUENTA LA TERMINACION ANTICIPADA POR MUTUO ACUERDO EL 16 DE SEPTIEMBRE DE 2025 CONFORME CONSTA EN LA MODIFIACION DEBIDMAENTE APROBADA EN LA PLATAFORMA DE SECOP II, SE HACE NECESARIO LIQUIDAR EL CONTRATO INTERADMINISTRATIVO No. 1.120.17-17-2604 , como en efecto aqui se hace, publicando el ACTA DE LIQUIDACION y aprobado por las partes."
  },
  {
   "id": "CO1.PCCNTR.8389762",
@@ -2916,16 +2916,16 @@
   "descripcion": "modificación por adición de valor en actividades de apoyo a eventos y cantadores de rio."
  },
  {
-  "id": "CO1.PCCNTR.8403952",
-  "fecha": "2025-10-31",
-  "tipo": "Modificacion General",
-  "descripcion": "En atencion a la justificacion emitida por parte del apoyo a la supervision del convenio, avalada por la ordenadora del gasto se procede a adicionar el mismo en la suma de $405.000.000.0000"
- },
- {
   "id": "CO1.PCCNTR.7615900",
   "fecha": "2025-10-31",
   "tipo": "Adicion en el valor",
   "descripcion": "Con OTROSI 2 se adiciona valor al contrato (Ver anexos)."
+ },
+ {
+  "id": "CO1.PCCNTR.8403952",
+  "fecha": "2025-10-31",
+  "tipo": "Modificacion General",
+  "descripcion": "En atencion a la justificacion emitida por parte del apoyo a la supervision del convenio, avalada por la ordenadora del gasto se procede a adicionar el mismo en la suma de $405.000.000.0000"
  },
  {
   "id": "CO1.PCCNTR.8519410",
@@ -3684,16 +3684,16 @@
   "descripcion": "Por medio de la presente modificación se adelanta la publicación del otrosí No. 1 de modificación al contrato interadministrativo No. IND-25-3923, actualizando e incorporando el certificado de disponibilidad presupuestal que ampara los recursos de la vigencia 2026."
  },
  {
-  "id": "CO1.PCCNTR.9269963",
-  "fecha": "2026-02-12",
-  "tipo": "Modificacion General",
-  "descripcion": "ACLARATORIA DE POLIZAS DE GARANTIAS"
- },
- {
   "id": "CO1.PCCNTR.8558676",
   "fecha": "2026-02-12",
   "tipo": "Modificacion General",
   "descripcion": "Mediante la presente modificación se procede a la publicación del Otrosí No. 1 al Contrato Interadministrativo No. IND-25-3924, con el propósito de incorporar en la Cláusula Sexta los Certificados de Disponibilidad Presupuestal correspondientes a la vigencia fiscal 2026y corrección de fecha de CDP."
+ },
+ {
+  "id": "CO1.PCCNTR.9269963",
+  "fecha": "2026-02-12",
+  "tipo": "Modificacion General",
+  "descripcion": "ACLARATORIA DE POLIZAS DE GARANTIAS"
  },
  {
   "id": "CO1.PCCNTR.8557797",
@@ -4938,12 +4938,6 @@
   "descripcion": "LAS PARTES MANIFIESTAN QUE ACEPTAN LA LIQUIDACIÓN DEL CONVENIO- NRO. 300. 12.01.001-2025. A PARTIR DE LA FECHA DE SUSCRIPCIÓN DE LA PRESENTE ACTA Y SE LIBERAN MUTUAMENTE DE CUALQUIER OTRA OBLIGACIÓN QUE PUEDA DERIVARSE DEL NEGOCIO JURÍDICO EN MENCIÓN DECLARÁNDOSE A PAZ Y SALVO POR TODO CONCEPTO."
  },
  {
-  "id": "CO1.PCCNTR.9164834",
-  "fecha": "2026-10-23",
-  "tipo": "Modificacion General",
-  "descripcion": "ADICIÓN Y PRÓRROGA DE ACUERDO CON LO JUSTIFCADO EN EL ACTA"
- },
- {
   "id": "CO1.PCCNTR.7930382",
   "fecha": "2026-10-23",
   "tipo": "No definido",
@@ -4954,6 +4948,12 @@
   "fecha": "2026-10-23",
   "tipo": "Modificacion General",
   "descripcion": "mediante el presente Otrosí No 1, las partes acuerdan realizar la modificación en disminución de frecuencias y su correspondiente redistribución interna de recursos entre las actividades contractuales correspondientes a los ítems 1. Asistencia operativa para actividades de socialización y divulgación. 2. Asistencia operativa y técnica para coordinación y seguimiento a obras. 3. Soporte operativo para visitas de proyectos multimodales. Con los recursos liberados de la disminución de frecuencias en dichas actividades se asignan los recursos y se crea la actividad: 4. Asistencia profesional para evaluación de la afectación a causa del sismo. Lo anterior, sin que con ello implique adición, reducción o modificación del valor total del Contrato Interadministrativo No. 1.360-19.18-8228 del 22 de julio de 2026, modificando la CLÁUSULA SEGUNDA: ACTIVIDADES ESPECÍFICAS Y/O ALCANCE DEL CONTRATO"
+ },
+ {
+  "id": "CO1.PCCNTR.9164834",
+  "fecha": "2026-10-23",
+  "tipo": "Modificacion General",
+  "descripcion": "ADICIÓN Y PRÓRROGA DE ACUERDO CON LO JUSTIFCADO EN EL ACTA"
  },
  {
   "id": "CO1.PCCNTR.8555449",
@@ -5556,6 +5556,24 @@
   "descripcion": "Sin Descripción"
  },
  {
+  "id": "CO1.PCCNTR.10145542",
+  "fecha": "2026-12-24",
+  "tipo": "Modificacion General",
+  "descripcion": "Que el Consejo de Estado en Sentencia del 16 de marzo de 2015, Rad. 30689, indicó que ante la necesidad de modificar o adicionar un contrato y/o convenio, deben verificarse de manera ineludible, entre otros, cinco 5 aspectos a saber: i Que el contrato adicional o modificatorio conste por escrito, en la medida que es un requisito de existencia del contrato estatal. ii Que se suscriba la convención dentro del plazo o vigencia del contrato, toda vez que un contrato cuyo plazo o condición ha operado, no es susceptible de ser adicionado, circunstancia en la que habría lugar a adelantar un nuevo proceso licitatorio o de selección de contratista, iii Que no se adicione por regla general en más allá del cincuenta 50 por ciento de su valor inicial, expresado en salarios mínimos mensuales legales vigentes, iv Que el objeto del contrato principal no se haya agotado, es decir, que todavía exista y sea viable su ejecución, y v Que no se altere el contenido del objeto inicial por uno nuevo, so pena"
+ },
+ {
+  "id": "CO1.PCCNTR.8558606",
+  "fecha": "2026-12-24",
+  "tipo": "Reactivación",
+  "descripcion": "Por medio de la presente se adelanta la suspensión del contrato interadministrativo No. IND-25-3922."
+ },
+ {
+  "id": "CO1.PCCNTR.10044832",
+  "fecha": "2026-12-24",
+  "tipo": "Modificacion General",
+  "descripcion": "Conforme a la soliciutd del supervisor, se prorroga el contraro, acorde a los documentos adjuntos."
+ },
+ {
   "id": "CO1.PCCNTR.9269963",
   "fecha": "2026-12-24",
   "tipo": "Modificacion General",
@@ -5566,11 +5584,5 @@
   "fecha": "2026-12-24",
   "tipo": "Suspensión",
   "descripcion": "REACTIVACION DE INTERVENTORIA DE CONTRATO DE OBRA"
- },
- {
-  "id": "CO1.PCCNTR.10044832",
-  "fecha": "2026-12-24",
-  "tipo": "Modificacion General",
-  "descripcion": "Conforme a la soliciutd del supervisor, se prorroga el contraro, acorde a los documentos adjuntos."
  }
 ]
