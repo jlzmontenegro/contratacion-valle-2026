@@ -3048,16 +3048,16 @@
   "descripcion": "Se adiciona el contrato de conformidad a lo establecido en el informe de supervisión"
  },
  {
-  "id": "CO1.PCCNTR.8197525",
-  "fecha": "2025-11-20",
-  "tipo": "Modificacion General",
-  "descripcion": "A través del presente se adiciona al valor del contrato la suma de $1.395.672.848, y se modificar la cláusula 2) VALOR TOTAL DEL CONTRATO, de conformidad con la solicitud adjunta, la cual hace parte integral del trámite."
- },
- {
   "id": "CO1.PCCNTR.8555013",
   "fecha": "2025-11-20",
   "tipo": "Modificacion General",
   "descripcion": "Por medio de la presente, se anexa el documento de propuesta del contratista que refleja las condiciones presupuestales acordadas por las partes, sustituyendo el documento de propuesta publicado inicialmente, el cual no corresponde a la versión actualizada al momento de la celebración del contrato."
+ },
+ {
+  "id": "CO1.PCCNTR.8197525",
+  "fecha": "2025-11-20",
+  "tipo": "Modificacion General",
+  "descripcion": "A través del presente se adiciona al valor del contrato la suma de $1.395.672.848, y se modificar la cláusula 2) VALOR TOTAL DEL CONTRATO, de conformidad con la solicitud adjunta, la cual hace parte integral del trámite."
  },
  {
   "id": "CO1.PCCNTR.7862067",
